@@ -1,11 +1,19 @@
 {
-  "all_equal_font_count": 40,
-  "all_fonts_equal": true,
+  "all_equal_font_count": 47,
+  "all_fonts_equal": false,
   "audit_id": "visual-word-extended-font-bitmap-audit-v1",
   "benchmark_id": "visual-word-substitution-gate-v2-v3",
   "comparisons_per_font": 384,
-  "font_count": 40,
-  "font_root": "/usr/share/fonts",
+  "failed_font_count": 1,
+  "font_count": 139,
+  "font_roots": [
+    "/usr/share/fonts",
+    "/usr/share/texlive",
+    "/usr/share/texmf",
+    "/usr/local/share/fonts",
+    "/home/ubuntu/.fonts",
+    "/home/ubuntu/.local/share/fonts"
+  ],
   "fonts": [
     {
       "comparison_count": 384,
@@ -286,9 +294,702 @@
       "name": "LiberationSerif-Regular.ttf",
       "path": "/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf",
       "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "GFSBaskerville.otf",
+      "path": "/usr/share/texlive/texmf-dist/fonts/opentype/public/gfsbaskerville/GFSBaskerville.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "GFSPorson.otf",
+      "path": "/usr/share/texlive/texmf-dist/fonts/opentype/public/gfsporson/GFSPorson.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 0,
+      "equal_count": 0,
+      "name": "HEJI2Text.otf",
+      "path": "/usr/share/texlive/texmf-dist/fonts/opentype/public/helmholtz-ellis-ji-notation/HEJI2Text.otf",
+      "status": "failed_to_load"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "Kerkis-Bold.otf",
+      "path": "/usr/share/texlive/texmf-dist/fonts/opentype/public/kerkis/Kerkis-Bold.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "Kerkis-BoldItalic.otf",
+      "path": "/usr/share/texlive/texmf-dist/fonts/opentype/public/kerkis/Kerkis-BoldItalic.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "Kerkis-BoldSmallCaps.otf",
+      "path": "/usr/share/texlive/texmf-dist/fonts/opentype/public/kerkis/Kerkis-BoldSmallCaps.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "Kerkis-Calligraphic.otf",
+      "path": "/usr/share/texlive/texmf-dist/fonts/opentype/public/kerkis/Kerkis-Calligraphic.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "Kerkis-Italic.otf",
+      "path": "/usr/share/texlive/texmf-dist/fonts/opentype/public/kerkis/Kerkis-Italic.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "Kerkis-SemiBold-Italic.otf",
+      "path": "/usr/share/texlive/texmf-dist/fonts/opentype/public/kerkis/Kerkis-SemiBold-Italic.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "Kerkis-SemiBold.otf",
+      "path": "/usr/share/texlive/texmf-dist/fonts/opentype/public/kerkis/Kerkis-SemiBold.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "Kerkis-SmallCaps.otf",
+      "path": "/usr/share/texlive/texmf-dist/fonts/opentype/public/kerkis/Kerkis-SmallCaps.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "Kerkis.otf",
+      "path": "/usr/share/texlive/texmf-dist/fonts/opentype/public/kerkis/Kerkis.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "KerkisSans-Bold.otf",
+      "path": "/usr/share/texlive/texmf-dist/fonts/opentype/public/kerkis/KerkisSans-Bold.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "KerkisSans-BoldItalic.otf",
+      "path": "/usr/share/texlive/texmf-dist/fonts/opentype/public/kerkis/KerkisSans-BoldItalic.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "KerkisSans-Italic.otf",
+      "path": "/usr/share/texlive/texmf-dist/fonts/opentype/public/kerkis/KerkisSans-Italic.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "KerkisSans-SmallCaps.otf",
+      "path": "/usr/share/texlive/texmf-dist/fonts/opentype/public/kerkis/KerkisSans-SmallCaps.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "KerkisSans.otf",
+      "path": "/usr/share/texlive/texmf-dist/fonts/opentype/public/kerkis/KerkisSans.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "Philokalia-Regular.otf",
+      "path": "/usr/share/texlive/texmf-dist/fonts/opentype/public/philokalia/Philokalia-Regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "Talos-Bold.otf",
+      "path": "/usr/share/texlive/texmf-dist/fonts/opentype/public/talos/Talos-Bold.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "Talos-BoldItalic.otf",
+      "path": "/usr/share/texlive/texmf-dist/fonts/opentype/public/talos/Talos-BoldItalic.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "Talos-Italic.otf",
+      "path": "/usr/share/texlive/texmf-dist/fonts/opentype/public/talos/Talos-Italic.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "Talos-Regular.otf",
+      "path": "/usr/share/texlive/texmf-dist/fonts/opentype/public/talos/Talos-Regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmmono10-italic.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmmono10-italic.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmmono10-regular.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmmono10-regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmmono12-regular.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmmono12-regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmmono8-regular.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmmono8-regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmmono9-regular.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmmono9-regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmmonocaps10-oblique.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmmonocaps10-oblique.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmmonocaps10-regular.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmmonocaps10-regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmmonolt10-bold.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmmonolt10-bold.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmmonolt10-boldoblique.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmmonolt10-boldoblique.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmmonolt10-oblique.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmmonolt10-oblique.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmmonolt10-regular.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmmonolt10-regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmmonoltcond10-oblique.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmmonoltcond10-oblique.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmmonoltcond10-regular.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmmonoltcond10-regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmmonoprop10-oblique.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmmonoprop10-oblique.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmmonoprop10-regular.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmmonoprop10-regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmmonoproplt10-bold.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmmonoproplt10-bold.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmmonoproplt10-boldoblique.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmmonoproplt10-boldoblique.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmmonoproplt10-oblique.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmmonoproplt10-oblique.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmmonoproplt10-regular.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmmonoproplt10-regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmmonoslant10-regular.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmmonoslant10-regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmroman10-bold.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmroman10-bold.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmroman10-bolditalic.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmroman10-bolditalic.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmroman10-italic.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmroman10-italic.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmroman10-regular.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmroman10-regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmroman12-bold.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmroman12-bold.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmroman12-italic.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmroman12-italic.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmroman12-regular.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmroman12-regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmroman17-regular.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmroman17-regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmroman5-bold.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmroman5-bold.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmroman5-regular.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmroman5-regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmroman6-bold.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmroman6-bold.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmroman6-regular.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmroman6-regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmroman7-bold.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmroman7-bold.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmroman7-italic.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmroman7-italic.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmroman7-regular.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmroman7-regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmroman8-bold.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmroman8-bold.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmroman8-italic.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmroman8-italic.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmroman8-regular.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmroman8-regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmroman9-bold.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmroman9-bold.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmroman9-italic.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmroman9-italic.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmroman9-regular.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmroman9-regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmromancaps10-oblique.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmromancaps10-oblique.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmromancaps10-regular.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmromancaps10-regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmromandemi10-oblique.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmromandemi10-oblique.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmromandemi10-regular.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmromandemi10-regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmromandunh10-oblique.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmromandunh10-oblique.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmromandunh10-regular.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmromandunh10-regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmromanslant10-bold.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmromanslant10-bold.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmromanslant10-regular.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmromanslant10-regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmromanslant12-regular.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmromanslant12-regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmromanslant17-regular.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmromanslant17-regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmromanslant8-regular.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmromanslant8-regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmromanslant9-regular.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmromanslant9-regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmromanunsl10-regular.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmromanunsl10-regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmsans10-bold.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmsans10-bold.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmsans10-boldoblique.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmsans10-boldoblique.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmsans10-oblique.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmsans10-oblique.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmsans10-regular.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmsans10-regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmsans12-oblique.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmsans12-oblique.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmsans12-regular.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmsans12-regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmsans17-oblique.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmsans17-oblique.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmsans17-regular.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmsans17-regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmsans8-oblique.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmsans8-oblique.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmsans8-regular.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmsans8-regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmsans9-oblique.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmsans9-oblique.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmsans9-regular.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmsans9-regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmsansdemicond10-oblique.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmsansdemicond10-oblique.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmsansdemicond10-regular.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmsansdemicond10-regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmsansquot8-bold.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmsansquot8-bold.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmsansquot8-boldoblique.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmsansquot8-boldoblique.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmsansquot8-oblique.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmsansquot8-oblique.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "lmsansquot8-regular.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm/lmsansquot8-regular.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 183,
+      "name": "latinmodern-math.otf",
+      "path": "/usr/share/texmf/fonts/opentype/public/lm-math/latinmodern-math.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "DevinBraille.ttf",
+      "path": "/home/ubuntu/.local/share/fonts/DevinBraille.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "JetBrainsMono-Bold.ttf",
+      "path": "/home/ubuntu/.local/share/fonts/JetBrainsMono-Bold.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "JetBrainsMono-Italic.ttf",
+      "path": "/home/ubuntu/.local/share/fonts/JetBrainsMono-Italic.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "JetBrainsMono-Regular.ttf",
+      "path": "/home/ubuntu/.local/share/fonts/JetBrainsMono-Regular.ttf",
+      "status": "ok"
     }
   ],
-  "loaded_font_count": 40,
+  "loaded_font_count": 138,
   "sample_count": 128,
   "sizes": [
     12,

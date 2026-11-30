@@ -9,19 +9,28 @@ from .benchmark import _apply_changes
 
 
 AUDIT_ID = "visual-word-extended-font-bitmap-audit-v1"
-FONT_ROOT = Path("/usr/share/fonts")
+FONT_ROOTS = (
+    Path("/usr/share/fonts"),
+    Path("/usr/share/texlive"),
+    Path("/usr/share/texmf"),
+    Path("/usr/local/share/fonts"),
+    Path.home() / ".fonts",
+    Path.home() / ".local/share/fonts",
+)
 FONT_SIZES = (12, 16, 24)
 
 
-def _font_paths(font_root: Path) -> tuple[Path, ...]:
+def _font_paths(font_roots: tuple[Path, ...]) -> tuple[Path, ...]:
     return tuple(
         path
-        for path in sorted(font_root.rglob("*"))
-        if path.suffix.lower() in {".ttf", ".otf"}
+        for root in font_roots
+        if root.is_dir()
+        for path in sorted(root.rglob("*"))
+        if path.is_file() and path.suffix.lower() in {".ttf", ".otf"}
     )
 
 
-def run(results_json: Path, compare_json: Path, font_root: Path = FONT_ROOT) -> dict[str, Any]:
+def run(results_json: Path, compare_json: Path, font_roots: tuple[Path, ...] = FONT_ROOTS) -> dict[str, Any]:
     results = json.loads(results_json.read_text(encoding="utf-8"))
     comparison = json.loads(compare_json.read_text(encoding="utf-8"))
     sources = {sample["sample_id"]: sample["text"] for sample in comparison["samples"]}
@@ -36,7 +45,7 @@ def run(results_json: Path, compare_json: Path, font_root: Path = FONT_ROOT) -> 
 
     font_rows: list[dict[str, Any]] = []
     comparison_count = len(sources) * len(FONT_SIZES)
-    for path in _font_paths(font_root):
+    for path in _font_paths(font_roots):
         equal_count = 0
         status = "ok"
         try:
@@ -66,7 +75,7 @@ def run(results_json: Path, compare_json: Path, font_root: Path = FONT_ROOT) -> 
     return {
         "audit_id": AUDIT_ID,
         "benchmark_id": results["benchmark_id"],
-        "font_root": str(font_root),
+        "font_roots": [str(root) for root in font_roots],
         "sizes": list(FONT_SIZES),
         "sample_count": len(sources),
         "font_count": len(font_rows),
@@ -89,10 +98,10 @@ def main() -> None:
         type=Path,
         default=Path("evidence/cycle8-gate-v2-confirmation-1200000-n64-2026-08-27/detector-compare.json"),
     )
-    parser.add_argument("--font-root", type=Path, default=FONT_ROOT)
+    parser.add_argument("--font-root", type=Path, action="append", default=None)
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
-    report = run(args.results, args.compare_json, args.font_root)
+    report = run(args.results, args.compare_json, tuple(args.font_root) if args.font_root else FONT_ROOTS)
     rendered = json.dumps(report, indent=2, sort_keys=True) + "\n"
     if args.output:
         args.output.write_text(rendered, encoding="utf-8")

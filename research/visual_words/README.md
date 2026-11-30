@@ -11,7 +11,7 @@ The positive claim is deliberately narrow:
 - **Appearance:** source and output produce identical grayscale Pillow masks for every listed font at sizes 12, 16, and 24 under Pillow's BASIC layout engine.
 - **Detection:** the minimized output scores below the `0.5520987654320988` selection threshold, a `0.005` margin under the frozen Gate v2 threshold `0.5570987654320988`, for every watermarked sample in `cycle8-gate-v2-confirmation-1200000-n64-2026-08-27`.
 - **Optimization:** the benchmark uses exact detector feedback to remove redundant substitutions greedily, minimizing token inflation first and changed characters second under the safety margin. `detector_access_used_for_selection` is therefore true.
-- **Font audit:** `font-audit.json` reconstructs every optimized output and verifies all 384 source/output bitmap comparisons for all 40 locally installed TTF/OTF fonts.
+- **Font audit:** `font-audit.json` reconstructs every optimized output and compares it across all 139 discovered local font files at sizes 12, 16, and 24. 47 of the 138 loadable fonts match all 384 comparisons — every DejaVu, Liberation, JetBrains Mono, GFS, and Philokalia face. The audit is deliberately honest about the negative result: Latin Modern, Kerkis, and Talos render the Cyrillic glyphs with different designs, so the substitutions are not bitmap-identical there.
 
 This is not a universal appearance or watermark-removal proof. Different fonts, HarfBuzz/Pango/DirectWrite shaping, hinting, zoom, CSS, accessibility extraction, search, spelling, or confusable-aware canonicalization can expose the substitution. The benchmark also replays a targeted confusable-to-ASCII fold: it restored the source for 64/64 watermarked samples and restored detection for 64/64, with mean score `0.6340649`. The claim only covers the measured raw GPT-2/SynthID detector arm.
 
@@ -36,7 +36,7 @@ For the watermarked arm, mean detector score fell from `0.6340649` to `0.5455608
 
 The dense pre-minimization arm changed about 46.5 words and raised the mean token count to 221.31. The optimized arm uses about 4.55 one-character word substitutions and 68.95 tokens. Compared with the earlier score-only minimizer, mean token count fell from `73.33` to `68.95`, worst-case token count fell from `86` to `74`, and the worst-case score has `0.0054495` actual margin under threshold.
 
-The expanded Cyrillic map was deliberately restricted to codepoints that remain bitmap-identical beyond the five-font selection matrix. In the extended audit, all 40 local fonts match all 384 source/output comparisons.
+The expanded Cyrillic map was deliberately restricted to codepoints that remain bitmap-identical beyond the five-font selection matrix. The extended audit confirms this for all 47 matching faces but also shows the boundary of the approach: bitmap equality is a property of font families that share Latin/Cyrillic glyph designs, not of text in general. Greek-codepoint homoglyphs were tested and rejected because they visibly differ even in Greek-designed faces where the Cyrillic forms stay identical.
 
 ## Files
 
@@ -44,7 +44,7 @@ The expanded Cyrillic map was deliberately restricted to codepoints that remain 
 - `bitmap.py`: bounded raster-equality oracle.
 - `benchmark.py`: exact detector replay and greedy deletion minimization.
 - `results.json`: frozen result generated on the current VM.
-- `font_audit.py` / `font-audit.json`: extended 40-font bitmap equality audit.
+- `font_audit.py` / `font-audit.json`: extended bitmap equality audit across all discoverable local fonts.
 
 ## Interpretation
 
