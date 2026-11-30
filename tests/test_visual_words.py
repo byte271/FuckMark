@@ -94,6 +94,34 @@ def test_greedy_minimize_prefers_lower_token_output_inside_margin() -> None:
     assert evaluations == 4
 
 
+def test_run_marks_margin_misses(tmp_path) -> None:
+    payload = {
+        "threshold": 0.6,
+        "model": "model",
+        "model_revision": "revision",
+        "samples": [{"sample_id": "sample", "domain": "domain", "label": "watermarked", "text": "access"}],
+        "scored_rows": [{"sample_id": "sample", "arm_id": "identity", "pristine_score": 0.55}],
+    }
+    path = tmp_path / "compare.json"
+    path.write_text(json.dumps(payload), encoding="utf-8")
+
+    class Oracle:
+        def equivalent(self, _source: str, _output: str) -> bool:
+            return True
+
+    class Scorer:
+        def tokenize(self, text: str) -> tuple[int, ...]:
+            return tuple(text.encode("utf-8"))
+
+        def score_text(self, text: str) -> tuple[float, int]:
+            return 0.55, len(self.tokenize(text))
+
+    report = run(path, oracle=Oracle(), scorer=Scorer(), safety_margin=0.1)
+
+    assert report["rows"][0]["margin_met"] is False
+    assert report["summaries"]["watermarked"]["margin_met_count"] == 0
+
+
 def test_run_rejects_nan_safety_margin(tmp_path) -> None:
     path = tmp_path / "compare.json"
     path.write_text(json.dumps({"threshold": 0.6, "samples": [], "scored_rows": []}), encoding="utf-8")
