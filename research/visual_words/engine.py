@@ -7,25 +7,34 @@ import re
 
 WORD_PATTERN = re.compile(r"[A-Za-z]+(?:['’][A-Za-z]+)*")
 
-VISUAL_VARIANTS = {
-    "a": "а",
-    "e": "е",
-    "o": "о",
-    "p": "р",
-    "c": "с",
-    "y": "у",
-    "x": "х",
-    "i": "і",
-    "A": "А",
-    "E": "Е",
-    "O": "О",
-    "P": "Р",
-    "C": "С",
-    "X": "Х",
-    "H": "Н",
-    "M": "М",
-    "T": "Т",
+VISUAL_VARIANT_OPTIONS = {
+    "a": ("а",),
+    "e": ("е",),
+    "o": ("о", "ο"),
+    "p": ("р",),
+    "c": ("с",),
+    "x": ("х",),
+    "j": ("ј",),
+    "s": ("ѕ",),
+    "A": ("Α",),
+    "B": ("В", "Β"),
+    "C": ("С",),
+    "E": ("Е", "Ε"),
+    "H": ("Н", "Η"),
+    "I": ("І", "Ι"),
+    "J": ("Ј",),
+    "K": ("Κ",),
+    "M": ("М", "Μ"),
+    "N": ("Ν",),
+    "O": ("О", "Ο"),
+    "P": ("Р", "Ρ"),
+    "S": ("Ѕ",),
+    "T": ("Т", "Τ"),
+    "X": ("Х", "Χ"),
+    "Y": ("Υ",),
+    "Z": ("Ζ",),
 }
+VISUAL_VARIANTS = {source: outputs[0] for source, outputs in VISUAL_VARIANT_OPTIONS.items()}
 
 
 @dataclass(frozen=True, slots=True)
@@ -48,7 +57,11 @@ class TransformResult:
         return bool(self.changes)
 
 
-VISUAL_VARIANT_INVERSE = {output: source for source, output in VISUAL_VARIANTS.items()}
+VISUAL_VARIANT_INVERSE = {
+    output: source
+    for source, outputs in VISUAL_VARIANT_OPTIONS.items()
+    for output in outputs
+}
 
 
 def visual_variant(word: str) -> str:

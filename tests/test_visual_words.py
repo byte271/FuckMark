@@ -2,22 +2,22 @@ from __future__ import annotations
 
 import json
 
-from research.visual_words.benchmark import _greedy_minimize, _stored_source_score, run
+from research.visual_words.benchmark import _greedy_minimize, _optimize_variants, _stored_source_score, run
 from research.visual_words.engine import fold_visual_variants, transform_text, visual_variant
 
 
 def test_visual_variant_maps_only_verified_pairs() -> None:
-    assert visual_variant("Watermark can preserve access") == "Wаtеrmаrk саn рrеsеrvе ассеss"
+    assert visual_variant("Watermark can preserve access") == "Wаtеrmаrk саn рrеѕеrvе ассеѕѕ"
 
 
 def test_transform_applies_only_oracle_accepted_words() -> None:
-    accepted = {"access": "ассеss", "machine": "mасhіnе"}
+    accepted = {"access": "ассеѕѕ", "machine": "mасhinе"}
 
     result = transform_text("access. machine text", lambda source, output: accepted.get(source) == output)
 
-    assert result.text == "ассеss. mасhіnе text"
+    assert result.text == "ассеѕѕ. mасhinе text"
     assert result.eligible_word_count == 2
-    assert result.changed_character_count == 8
+    assert result.changed_character_count == 9
     assert tuple(change.source for change in result.changes) == ("access", "machine")
 
 
@@ -32,7 +32,7 @@ def test_contraction_is_one_word_candidate() -> None:
     result = transform_text("you're ready", lambda _source, _output: True)
 
     assert tuple(change.source for change in result.changes) == ("you're", "ready")
-    assert result.text.startswith("уоu'rе")
+    assert result.text.startswith("yоu'rе")
 
 
 def test_transform_rejects_non_string_input() -> None:
@@ -48,6 +48,7 @@ def test_fold_visual_variants_reverses_transformed_alphabet() -> None:
     result = transform_text("Watermark can preserve access")
 
     assert fold_visual_variants(result.text) == "Watermark can preserve access"
+    assert fold_visual_variants("Α Β ο Ο") == "A B o O"
 
 
 def test_stored_source_score_accepts_repeated_cycle7_pristine_score() -> None:
@@ -91,6 +92,26 @@ def test_greedy_minimize_prefers_lower_token_output_inside_margin() -> None:
     assert output == "X b"
     assert selected == (changes[0],)
     assert score == 0.3
+    assert evaluations == 4
+
+
+def test_variant_optimizer_prefers_bitmap_equal_lower_score_variant() -> None:
+    class Oracle:
+        def equivalent(self, _source: str, _output: str) -> bool:
+            return True
+
+    class Scorer:
+        scores = {"a o": 0.8, "a о": 0.4, "a ο": 0.1}
+
+        def score_text(self, text: str) -> tuple[float, int]:
+            return self.scores[text], len(text)
+
+    changes = ({"start": 2, "end": 3, "source": "o", "output": "о"},)
+
+    selected, score, evaluations = _optimize_variants("a o", changes, Scorer(), 0.5, Oracle(), {})
+
+    assert selected[0]["output"] == "ο"
+    assert score == 0.1
     assert evaluations == 4
 
 
