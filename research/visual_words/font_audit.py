@@ -73,7 +73,8 @@ def run(results_json: Path, compare_json: Path, font_root: Path = FONT_ROOT) -> 
         "loaded_font_count": len(loaded),
         "all_equal_font_count": sum(row["equal_count"] == row["comparison_count"] for row in loaded),
         "comparisons_per_font": comparison_count,
-        "all_fonts_equal": bool(loaded) and all(
+        "failed_font_count": len(font_rows) - len(loaded),
+        "all_fonts_equal": bool(font_rows) and len(loaded) == len(font_rows) and all(
             row["equal_count"] == row["comparison_count"] for row in loaded
         ),
         "fonts": font_rows,
