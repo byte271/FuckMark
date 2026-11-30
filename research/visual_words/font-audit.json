@@ -1,0 +1,298 @@
+{
+  "all_equal_font_count": 40,
+  "all_fonts_equal": true,
+  "audit_id": "visual-word-extended-font-bitmap-audit-v1",
+  "benchmark_id": "visual-word-substitution-gate-v2-v3",
+  "comparisons_per_font": 384,
+  "font_count": 40,
+  "font_root": "/usr/share/fonts",
+  "fonts": [
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "GFSPorson.otf",
+      "path": "/usr/share/fonts/opentype/porson/GFSPorson.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "GFSBaskerville.otf",
+      "path": "/usr/share/fonts/truetype/baskerville/GFSBaskerville.otf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "DejaVuSans-Bold.ttf",
+      "path": "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "DejaVuSans.ttf",
+      "path": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "DejaVuSansMono-Bold.ttf",
+      "path": "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "DejaVuSansMono.ttf",
+      "path": "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "DejaVuSerif-Bold.ttf",
+      "path": "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "DejaVuSerif.ttf",
+      "path": "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "JetBrainsMono-Bold.ttf",
+      "path": "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-Bold.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "JetBrainsMono-BoldItalic.ttf",
+      "path": "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-BoldItalic.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "JetBrainsMono-ExtraBold.ttf",
+      "path": "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-ExtraBold.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "JetBrainsMono-ExtraBoldItalic.ttf",
+      "path": "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-ExtraBoldItalic.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "JetBrainsMono-ExtraLight.ttf",
+      "path": "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-ExtraLight.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "JetBrainsMono-ExtraLightItalic.ttf",
+      "path": "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-ExtraLightItalic.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "JetBrainsMono-Italic.ttf",
+      "path": "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-Italic.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "JetBrainsMono-Light.ttf",
+      "path": "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-Light.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "JetBrainsMono-LightItalic.ttf",
+      "path": "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-LightItalic.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "JetBrainsMono-Medium.ttf",
+      "path": "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-Medium.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "JetBrainsMono-MediumItalic.ttf",
+      "path": "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-MediumItalic.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "JetBrainsMono-Regular.ttf",
+      "path": "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-Regular.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "JetBrainsMono-SemiBold.ttf",
+      "path": "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-SemiBold.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "JetBrainsMono-SemiBoldItalic.ttf",
+      "path": "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-SemiBoldItalic.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "JetBrainsMono-Thin.ttf",
+      "path": "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-Thin.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "JetBrainsMono-ThinItalic.ttf",
+      "path": "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-ThinItalic.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "LiberationMono-Bold.ttf",
+      "path": "/usr/share/fonts/truetype/liberation/LiberationMono-Bold.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "LiberationMono-BoldItalic.ttf",
+      "path": "/usr/share/fonts/truetype/liberation/LiberationMono-BoldItalic.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "LiberationMono-Italic.ttf",
+      "path": "/usr/share/fonts/truetype/liberation/LiberationMono-Italic.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "LiberationMono-Regular.ttf",
+      "path": "/usr/share/fonts/truetype/liberation/LiberationMono-Regular.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "LiberationSans-Bold.ttf",
+      "path": "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "LiberationSans-BoldItalic.ttf",
+      "path": "/usr/share/fonts/truetype/liberation/LiberationSans-BoldItalic.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "LiberationSans-Italic.ttf",
+      "path": "/usr/share/fonts/truetype/liberation/LiberationSans-Italic.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "LiberationSans-Regular.ttf",
+      "path": "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "LiberationSansNarrow-Bold.ttf",
+      "path": "/usr/share/fonts/truetype/liberation/LiberationSansNarrow-Bold.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "LiberationSansNarrow-BoldItalic.ttf",
+      "path": "/usr/share/fonts/truetype/liberation/LiberationSansNarrow-BoldItalic.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "LiberationSansNarrow-Italic.ttf",
+      "path": "/usr/share/fonts/truetype/liberation/LiberationSansNarrow-Italic.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "LiberationSansNarrow-Regular.ttf",
+      "path": "/usr/share/fonts/truetype/liberation/LiberationSansNarrow-Regular.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "LiberationSerif-Bold.ttf",
+      "path": "/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "LiberationSerif-BoldItalic.ttf",
+      "path": "/usr/share/fonts/truetype/liberation/LiberationSerif-BoldItalic.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "LiberationSerif-Italic.ttf",
+      "path": "/usr/share/fonts/truetype/liberation/LiberationSerif-Italic.ttf",
+      "status": "ok"
+    },
+    {
+      "comparison_count": 384,
+      "equal_count": 384,
+      "name": "LiberationSerif-Regular.ttf",
+      "path": "/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf",
+      "status": "ok"
+    }
+  ],
+  "loaded_font_count": 40,
+  "sample_count": 128,
+  "sizes": [
+    12,
+    16,
+    24
+  ]
+}

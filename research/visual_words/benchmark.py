@@ -2,7 +2,6 @@ from __future__ import annotations
 
 import argparse
 import hashlib
-import itertools
 import json
 import math
 from pathlib import Path
@@ -10,7 +9,7 @@ from statistics import mean
 from typing import Any
 
 from .bitmap import BitmapFont, BitmapOracle
-from .engine import VISUAL_VARIANT_OPTIONS, fold_visual_variants, transform_text
+from .engine import fold_visual_variants, transform_text
 
 
 BENCHMARK_ID = "visual-word-substitution-gate-v2-v3"
@@ -137,70 +136,6 @@ def _greedy_minimize(
     return output, current, score, evaluations
 
 
-def _word_variant_outputs(
-    word: str,
-    oracle: BitmapOracle,
-    cache: dict[str, tuple[str, ...]],
-) -> tuple[str, ...]:
-    cached = cache.get(word)
-    if cached is not None:
-        return cached
-    positions = [
-        (index, VISUAL_VARIANT_OPTIONS[character])
-        for index, character in enumerate(word)
-        if character in VISUAL_VARIANT_OPTIONS
-    ]
-    variants: list[str] = []
-    for choices in itertools.product(*(options for _, options in positions)):
-        characters = list(word)
-        for (index, _), replacement in zip(positions, choices):
-            characters[index] = replacement
-        variant = "".join(characters)
-        if variant != word and oracle.equivalent(word, variant):
-            variants.append(variant)
-    cache[word] = tuple(variants)
-    return cache[word]
-
-
-def _optimize_variants(
-    source: str,
-    changes: tuple[dict[str, Any], ...],
-    scorer: ExactScorer,
-    target_score: float,
-    oracle: BitmapOracle,
-    variant_cache: dict[str, tuple[str, ...]],
-) -> tuple[tuple[dict[str, Any], ...], float, int]:
-    current = tuple(dict(change) for change in changes)
-    evaluations = 0
-    while True:
-        best_score, best_tokens = scorer.score_text(_apply_changes(source, current))
-        evaluations += 1
-        best_objective = (best_tokens, _changed_character_count(current), best_score)
-        best_changes = None
-        for index, change in enumerate(current):
-            for variant in _word_variant_outputs(change["source"], oracle, variant_cache):
-                if variant == change["output"]:
-                    continue
-                candidate_list = list(current)
-                candidate_list[index] = {**change, "output": variant}
-                candidate_changes = tuple(candidate_list)
-                candidate_score, candidate_tokens = scorer.score_text(_apply_changes(source, candidate_changes))
-                evaluations += 1
-                if candidate_score >= target_score:
-                    continue
-                objective = (
-                    candidate_tokens,
-                    _changed_character_count(candidate_changes),
-                    candidate_score,
-                )
-                if objective < best_objective:
-                    best_objective = objective
-                    best_changes = candidate_changes
-        if best_changes is None:
-            return tuple(current), best_score, evaluations
-        current = best_changes
-
-
 def run(
     compare_json: Path,
     *,
@@ -216,7 +151,6 @@ def run(
     oracle = oracle or BitmapOracle(DEFAULT_FONT_SPECS)
     scorer = scorer or ExactScorer()
     word_cache: dict[str, bool] = {}
-    word_variant_cache: dict[str, tuple[str, ...]] = {}
 
     def word_equivalent(source: str, output: str) -> bool:
         if source not in word_cache:
@@ -239,22 +173,6 @@ def run(
         output, selected_changes, output_score, evaluations = _greedy_minimize(
             source, changes, scorer, target_score
         )
-        for _ in range(8):
-            previous_changes = selected_changes
-            selected_changes, output_score, variant_evaluations = _optimize_variants(
-                source,
-                selected_changes,
-                scorer,
-                target_score,
-                oracle,
-                word_variant_cache,
-            )
-            output, selected_changes, output_score, deletion_evaluations = _greedy_minimize(
-                source, selected_changes, scorer, target_score
-            )
-            evaluations += variant_evaluations + deletion_evaluations
-            if selected_changes == previous_changes:
-                break
         minimizer_evaluations += evaluations
         output_tokens = len(scorer.tokenize(output))
         visual_equal = oracle.equivalent(source, output)
@@ -320,7 +238,7 @@ def run(
     }
     report = {
         "benchmark_id": BENCHMARK_ID,
-        "mechanism_id": "word-level-confusable-visual-substitution-v2",
+        "mechanism_id": "word-level-cyrillic-visual-substitution-v2",
         "appearance_contract": (
             "exact Pillow grayscale bitmap equality under the listed font paths, "
             "sizes, and BASIC layout engine; not a universal claim for every renderer"
@@ -342,8 +260,6 @@ def run(
         ],
         "word_cache_size": len(word_cache),
         "word_cache_accepted": sum(word_cache.values()),
-        "word_variant_cache_size": len(word_variant_cache),
-        "word_variant_candidates": sum(len(variants) for variants in word_variant_cache.values()),
         "baseline_score_max_abs_error": max(baseline_errors, default=0.0),
         "detector_access_used_for_selection": True,
         "minimizer_detector_evaluations": minimizer_evaluations,

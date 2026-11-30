@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import json
 
-from research.visual_words.benchmark import _greedy_minimize, _optimize_variants, _stored_source_score, run
+from research.visual_words.benchmark import _greedy_minimize, _stored_source_score, run
 from research.visual_words.engine import fold_visual_variants, transform_text, visual_variant
 
 
@@ -48,7 +48,7 @@ def test_fold_visual_variants_reverses_transformed_alphabet() -> None:
     result = transform_text("Watermark can preserve access")
 
     assert fold_visual_variants(result.text) == "Watermark can preserve access"
-    assert fold_visual_variants("Α Β ο Ο") == "A B o O"
+    assert fold_visual_variants("В І о О") == "B I o O"
 
 
 def test_stored_source_score_accepts_repeated_cycle7_pristine_score() -> None:
@@ -92,26 +92,6 @@ def test_greedy_minimize_prefers_lower_token_output_inside_margin() -> None:
     assert output == "X b"
     assert selected == (changes[0],)
     assert score == 0.3
-    assert evaluations == 4
-
-
-def test_variant_optimizer_prefers_bitmap_equal_lower_score_variant() -> None:
-    class Oracle:
-        def equivalent(self, _source: str, _output: str) -> bool:
-            return True
-
-    class Scorer:
-        scores = {"a o": 0.8, "a о": 0.4, "a ο": 0.1}
-
-        def score_text(self, text: str) -> tuple[float, int]:
-            return self.scores[text], len(text)
-
-    changes = ({"start": 2, "end": 3, "source": "o", "output": "о"},)
-
-    selected, score, evaluations = _optimize_variants("a o", changes, Scorer(), 0.5, Oracle(), {})
-
-    assert selected[0]["output"] == "ο"
-    assert score == 0.1
     assert evaluations == 4
 
 
