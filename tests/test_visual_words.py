@@ -1,6 +1,8 @@
 from __future__ import annotations
 
-from research.visual_words.benchmark import _greedy_minimize, _stored_source_score
+import json
+
+from research.visual_words.benchmark import _greedy_minimize, _stored_source_score, run
 from research.visual_words.engine import fold_visual_variants, transform_text, visual_variant
 
 
@@ -90,3 +92,15 @@ def test_greedy_minimize_prefers_lower_token_output_inside_margin() -> None:
     assert selected == (changes[0],)
     assert score == 0.3
     assert evaluations == 4
+
+
+def test_run_rejects_nan_safety_margin(tmp_path) -> None:
+    path = tmp_path / "compare.json"
+    path.write_text(json.dumps({"threshold": 0.6, "samples": [], "scored_rows": []}), encoding="utf-8")
+
+    try:
+        run(path, safety_margin=float("nan"))
+    except ValueError as error:
+        assert "finite" in str(error)
+    else:
+        raise AssertionError("NaN safety margin was accepted")

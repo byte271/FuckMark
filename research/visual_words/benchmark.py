@@ -3,6 +3,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import math
 from pathlib import Path
 from statistics import mean
 from typing import Any
@@ -144,8 +145,8 @@ def run(
 ) -> dict[str, Any]:
     payload = json.loads(compare_json.read_text(encoding="utf-8"))
     threshold = float(payload["threshold"])
-    if safety_margin < 0 or safety_margin >= threshold:
-        raise ValueError("safety_margin must be nonnegative and below the detector threshold")
+    if not math.isfinite(safety_margin) or safety_margin < 0 or safety_margin >= threshold:
+        raise ValueError("safety_margin must be finite, nonnegative, and below the detector threshold")
     target_score = threshold - safety_margin
     oracle = oracle or BitmapOracle(DEFAULT_FONT_SPECS)
     scorer = scorer or ExactScorer()
