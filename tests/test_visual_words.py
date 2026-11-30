@@ -1,0 +1,40 @@
+from __future__ import annotations
+
+from research.visual_words.engine import fold_visual_variants, transform_text, visual_variant
+
+
+def test_visual_variant_maps_only_verified_pairs() -> None:
+    assert visual_variant("Watermark can preserve access") == "Wаtеrmаrk саn рrеsеrvе ассеss"
+
+
+def test_transform_applies_only_oracle_accepted_words() -> None:
+    accepted = {"access": "ассеss", "machine": "mасhіnе"}
+
+    result = transform_text("access. machine text", lambda source, output: accepted.get(source) == output)
+
+    assert result.text == "ассеss. mасhіnе text"
+    assert result.eligible_word_count == 2
+    assert result.changed_character_count == 8
+    assert tuple(change.source for change in result.changes) == ("access", "machine")
+
+
+def test_transform_preserves_rejected_words_and_punctuation() -> None:
+    result = transform_text("quick, text!", lambda _source, _output: False)
+
+    assert result.text == "quick, text!"
+    assert not result.changed
+
+
+def test_transform_rejects_non_string_input() -> None:
+    try:
+        transform_text(123)
+    except TypeError as error:
+        assert str(error) == "text must be a string"
+    else:
+        raise AssertionError("non-string input was accepted")
+
+
+def test_fold_visual_variants_reverses_transformed_alphabet() -> None:
+    result = transform_text("Watermark can preserve access")
+
+    assert fold_visual_variants(result.text) == "Watermark can preserve access"
