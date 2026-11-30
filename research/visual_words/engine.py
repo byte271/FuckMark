@@ -5,7 +5,7 @@ from dataclasses import dataclass
 import re
 
 
-WORD_PATTERN = re.compile(r"[A-Za-z]+")
+WORD_PATTERN = re.compile(r"[A-Za-z]+(?:['’][A-Za-z]+)*")
 
 VISUAL_VARIANTS = {
     "a": "а",

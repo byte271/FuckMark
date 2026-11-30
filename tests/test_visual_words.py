@@ -25,6 +25,13 @@ def test_transform_preserves_rejected_words_and_punctuation() -> None:
     assert not result.changed
 
 
+def test_contraction_is_one_word_candidate() -> None:
+    result = transform_text("you're ready", lambda _source, _output: True)
+
+    assert tuple(change.source for change in result.changes) == ("you're", "ready")
+    assert result.text.startswith("уоu'rе")
+
+
 def test_transform_rejects_non_string_input() -> None:
     try:
         transform_text(123)
@@ -38,3 +45,4 @@ def test_fold_visual_variants_reverses_transformed_alphabet() -> None:
     result = transform_text("Watermark can preserve access")
 
     assert fold_visual_variants(result.text) == "Watermark can preserve access"
+

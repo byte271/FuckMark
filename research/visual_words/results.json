@@ -51,7 +51,7 @@
     }
   ],
   "mechanism_id": "word-level-cyrillic-visual-substitution-v1",
-  "minimizer_detector_evaluations": 68277,
+  "minimizer_detector_evaluations": 67904,
   "model": "openai-community/gpt2",
   "model_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
   "rows": [
@@ -791,10 +791,10 @@
       "changed_words": 4,
       "changes": [
         {
-          "end": 141,
-          "output": "r\u0435",
-          "source": "re",
-          "start": 139
+          "end": 24,
+          "output": "f\u043er",
+          "source": "for",
+          "start": 21
         },
         {
           "end": 159,
@@ -809,18 +809,18 @@
           "start": 179
         },
         {
-          "end": 202,
-          "output": "r\u0435",
-          "source": "re",
-          "start": 200
+          "end": 211,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 209
         }
       ],
       "dense_bitmap_equal": true,
-      "dense_changed_characters": 51,
-      "dense_changed_words": 37,
+      "dense_changed_characters": 48,
+      "dense_changed_words": 34,
       "dense_detected": false,
-      "dense_score": 0.48988000303789775,
-      "dense_tokens": 143,
+      "dense_score": 0.4971223866572704,
+      "dense_tokens": 137,
       "detected": false,
       "domain": "conversational_prose",
       "folded_detected": true,
@@ -828,9 +828,9 @@
       "folded_score": 0.6630471380471381,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5381895881895882,
-      "output_sha256": "0445bad122ff33f461f2ccfc2f0f064224fa7b2bfe72a51c11bf83d2fb1359a0",
-      "output_tokens": 70,
+      "output_score": 0.5416083916083916,
+      "output_sha256": "ac781e45d0576055ccbd93338bf51cc7df678fd5900b74fbcb42ca6ba0f44efe",
+      "output_tokens": 69,
       "sample_id": "cycle8-1200000-10-conversational_prose-watermarked",
       "source_score": 0.6630471380471381,
       "source_tokens": 64,
@@ -1106,11 +1106,11 @@
         }
       ],
       "dense_bitmap_equal": true,
-      "dense_changed_characters": 56,
-      "dense_changed_words": 36,
+      "dense_changed_characters": 55,
+      "dense_changed_words": 35,
       "dense_detected": false,
-      "dense_score": 0.4991864958307911,
-      "dense_tokens": 158,
+      "dense_score": 0.508915687487116,
+      "dense_tokens": 156,
       "detected": false,
       "domain": "conversational_prose",
       "folded_detected": true,
@@ -2484,11 +2484,11 @@
         }
       ],
       "dense_bitmap_equal": true,
-      "dense_changed_characters": 45,
-      "dense_changed_words": 32,
+      "dense_changed_characters": 44,
+      "dense_changed_words": 31,
       "dense_detected": false,
-      "dense_score": 0.5147306397306397,
-      "dense_tokens": 136,
+      "dense_score": 0.5137463343108505,
+      "dense_tokens": 134,
       "detected": false,
       "domain": "conversational_prose",
       "folded_detected": true,
@@ -2597,7 +2597,7 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 4,
+      "changed_characters": 6,
       "changed_words": 3,
       "changes": [
         {
@@ -2607,24 +2607,24 @@
           "start": 88
         },
         {
+          "end": 194,
+          "output": "\u0440\u0435rs\u043en",
+          "source": "person",
+          "start": 188
+        },
+        {
           "end": 235,
           "output": "\u0430b\u043eut",
           "source": "about",
           "start": 230
-        },
-        {
-          "end": 251,
-          "output": "r\u0435",
-          "source": "re",
-          "start": 249
         }
       ],
       "dense_bitmap_equal": true,
-      "dense_changed_characters": 49,
-      "dense_changed_words": 33,
+      "dense_changed_characters": 48,
+      "dense_changed_words": 32,
       "dense_detected": false,
-      "dense_score": 0.48905081347829443,
-      "dense_tokens": 141,
+      "dense_score": 0.48843081982616865,
+      "dense_tokens": 139,
       "detected": false,
       "domain": "general_explanatory",
       "folded_detected": true,
@@ -2632,9 +2632,9 @@
       "folded_score": 0.6238636363636363,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5408940147746117,
-      "output_sha256": "d63e8d3cfb771cfeaf7ded32746ab564f6cbd82a4321de3843ff97ed41bacc20",
-      "output_tokens": 71,
+      "output_score": 0.5427849927849928,
+      "output_sha256": "cbd8fb42dd45a4a2ef24b09cbfa11e1aad7a7635885f378431289cf13225f420",
+      "output_tokens": 74,
       "sample_id": "cycle8-1200000-36-general_explanatory-watermarked",
       "source_score": 0.6238636363636363,
       "source_tokens": 64,
@@ -2762,11 +2762,11 @@
         }
       ],
       "dense_bitmap_equal": true,
-      "dense_changed_characters": 51,
-      "dense_changed_words": 40,
+      "dense_changed_characters": 50,
+      "dense_changed_words": 39,
       "dense_detected": false,
-      "dense_score": 0.5264236568584395,
-      "dense_tokens": 149,
+      "dense_score": 0.5293560606060606,
+      "dense_tokens": 147,
       "detected": false,
       "domain": "conversational_prose",
       "folded_detected": true,
@@ -3613,9 +3613,9 @@
       "changed_words": 3,
       "changes": [
         {
-          "end": 125,
-          "output": "d\u043en",
-          "source": "don",
+          "end": 127,
+          "output": "d\u043en't",
+          "source": "don't",
           "start": 122
         },
         {
@@ -3632,11 +3632,11 @@
         }
       ],
       "dense_bitmap_equal": true,
-      "dense_changed_characters": 48,
-      "dense_changed_words": 32,
+      "dense_changed_characters": 47,
+      "dense_changed_words": 31,
       "dense_detected": false,
-      "dense_score": 0.5156261866788182,
-      "dense_tokens": 140,
+      "dense_score": 0.5191225229393168,
+      "dense_tokens": 138,
       "detected": false,
       "domain": "conversational_prose",
       "folded_detected": true,
@@ -4213,11 +4213,11 @@
         }
       ],
       "dense_bitmap_equal": true,
-      "dense_changed_characters": 37,
-      "dense_changed_words": 30,
+      "dense_changed_characters": 36,
+      "dense_changed_words": 29,
       "dense_detected": false,
-      "dense_score": 0.4822153155486489,
-      "dense_tokens": 121,
+      "dense_score": 0.48447518664909967,
+      "dense_tokens": 119,
       "detected": false,
       "domain": "conversational_prose",
       "folded_detected": true,
@@ -4284,11 +4284,11 @@
         }
       ],
       "dense_bitmap_equal": true,
-      "dense_changed_characters": 47,
-      "dense_changed_words": 31,
+      "dense_changed_characters": 46,
+      "dense_changed_words": 30,
       "dense_detected": false,
-      "dense_score": 0.514336069023569,
-      "dense_tokens": 129,
+      "dense_score": 0.5222974425102084,
+      "dense_tokens": 127,
       "detected": false,
       "domain": "structured_instructional",
       "folded_detected": true,
@@ -4464,11 +4464,11 @@
       "changed_words": 0,
       "changes": [],
       "dense_bitmap_equal": true,
-      "dense_changed_characters": 42,
-      "dense_changed_words": 31,
+      "dense_changed_characters": 41,
+      "dense_changed_words": 30,
       "dense_detected": false,
-      "dense_score": 0.5143097643097643,
-      "dense_tokens": 138,
+      "dense_score": 0.5086441336441336,
+      "dense_tokens": 136,
       "detected": false,
       "domain": "conversational_prose",
       "folded_detected": false,
@@ -4607,7 +4607,7 @@
       "stored_identity_score": 0.6336868686868686
     }
   ],
-  "rows_sha256": "78cca821a82771a3ace75e13d0b65c36a5b87d6c4cd4a2ab00eed98678dc4069",
+  "rows_sha256": "adf11404f30c6b255b21c196c1e832a39aad1dc942ec10e17fb9c6251c50cd05",
   "source_artifact": "evidence/cycle8-gate-v2-confirmation-1200000-n64-2026-08-27/detector-compare.json",
   "summaries": {
     "unwatermarked": {
@@ -4628,25 +4628,25 @@
       "dense_changed_characters": {
         "count": 64,
         "max": 84,
-        "mean": 51.34375,
+        "mean": 51.328125,
         "min": 5
       },
       "dense_changed_words": {
         "count": 64,
         "max": 42,
-        "mean": 30.6875,
+        "mean": 30.671875,
         "min": 4
       },
       "dense_score": {
         "count": 64,
         "max": 0.548057498057498,
-        "mean": 0.5012802041238185,
+        "mean": 0.5011916786446681,
         "min": 0.453493265993266
       },
       "dense_tokens": {
         "count": 64,
         "max": 195,
-        "mean": 144.484375,
+        "mean": 144.453125,
         "min": 69
       },
       "folded_detected_count": 1,
@@ -4683,7 +4683,7 @@
       "changed_characters": {
         "count": 64,
         "max": 14,
-        "mean": 5.890625,
+        "mean": 5.921875,
         "min": 1
       },
       "changed_words": {
@@ -4695,25 +4695,25 @@
       "dense_changed_characters": {
         "count": 64,
         "max": 76,
-        "mean": 51.984375,
+        "mean": 51.828125,
         "min": 13
       },
       "dense_changed_words": {
         "count": 64,
         "max": 51,
-        "mean": 32.078125,
+        "mean": 31.921875,
         "min": 11
       },
       "dense_score": {
         "count": 64,
         "max": 0.5447118241235889,
-        "mean": 0.5028516082515604,
+        "mean": 0.5033518779515446,
         "min": 0.46330324521813887
       },
       "dense_tokens": {
         "count": 64,
         "max": 184,
-        "mean": 144.46875,
+        "mean": 144.15625,
         "min": 83
       },
       "folded_detected_count": 64,
@@ -4727,14 +4727,14 @@
       "output_tokens": {
         "count": 64,
         "max": 86,
-        "mean": 73.296875,
+        "mean": 73.328125,
         "min": 66
       },
       "sample_count": 64,
       "score": {
         "count": 64,
         "max": 0.5569712274257729,
-        "mean": 0.5454307800897469,
+        "mean": 0.5455137454245779,
         "min": 0.5299873737373737
       },
       "source_score": {
@@ -4747,6 +4747,6 @@
   },
   "threshold": 0.5570987654320988,
   "watermark_claim_scope": "the transformed text scores below the frozen GPT-2/SynthID Gate v2 threshold in the raw-detector arm; it does not prove removal under normalization, token repair, confusable folding, other detectors, or generation-time verification",
-  "word_cache_accepted": 531,
-  "word_cache_size": 966
+  "word_cache_accepted": 540,
+  "word_cache_size": 980
 }

@@ -28,12 +28,12 @@ The local benchmark required `torch`, `tiktoken`, and `pillow` in addition to th
 
 | Label | Samples | Bitmap equal | Below threshold | Changed words mean | Output tokens mean |
 |---|---:|---:|---:|---:|---:|
-| Watermarked | 64 | 64 | 64 | 3.0 | 73.30 |
+| Watermarked | 64 | 64 | 64 | 3.0 | 73.33 |
 | Unwatermarked | 64 | 64 | 64 | 0.016 | 64.05 |
 
-For the watermarked arm, mean detector score fell from `0.6340649` to `0.5454308`, with maximum `0.5569712`, below the `0.5570988` threshold. The source-score replay matched the stored identity scores with maximum absolute error `0.0`.
+For the watermarked arm, mean detector score fell from `0.6340649` to `0.5455137`, with maximum `0.5569712`, below the `0.5570988` threshold. The source-score replay matched the stored identity scores with maximum absolute error `0.0`.
 
-The dense pre-minimization arm changed about 32 words and raised the mean token count to 144.47. The greedy minimizer reduced that to about 3 words and 73.30 tokens while keeping all 64 watermarked outputs below threshold.
+The dense pre-minimization arm changed about 32 words and raised the mean token count to 144.16. The greedy minimizer reduced that to about 3 words and 73.33 tokens while keeping all 64 watermarked outputs below threshold.
 
 ## Files
 
