@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from research.visual_words.benchmark import _stored_source_score
 from research.visual_words.engine import fold_visual_variants, transform_text, visual_variant
 
 
@@ -46,3 +47,25 @@ def test_fold_visual_variants_reverses_transformed_alphabet() -> None:
 
     assert fold_visual_variants(result.text) == "Watermark can preserve access"
 
+
+def test_stored_source_score_accepts_repeated_cycle7_pristine_score() -> None:
+    rows = [
+        {"sample_id": "sample", "arm_id": "cycle7_durable", "pristine_score": 0.5},
+        {"sample_id": "sample", "arm_id": "cycle7_combined", "pristine_score": 0.5},
+    ]
+
+    assert _stored_source_score(rows, "sample") == 0.5
+
+
+def test_stored_source_score_rejects_inconsistent_non_identity_rows() -> None:
+    rows = [
+        {"sample_id": "sample", "arm_id": "one", "pristine_score": 0.5},
+        {"sample_id": "sample", "arm_id": "two", "pristine_score": 0.6},
+    ]
+
+    try:
+        _stored_source_score(rows, "sample")
+    except ValueError as error:
+        assert "no stable pristine source score" in str(error)
+    else:
+        raise AssertionError("inconsistent pristine scores were accepted")

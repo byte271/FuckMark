@@ -70,6 +70,19 @@ def _statistics(values: list[float]) -> dict[str, float | int]:
     }
 
 
+def _stored_source_score(scored_rows: list[dict[str, Any]], sample_id: str) -> float:
+    rows = [row for row in scored_rows if row["sample_id"] == sample_id]
+    if not rows:
+        raise ValueError(f"comparison has no scored rows for {sample_id}")
+    identity_rows = [row for row in rows if row["arm_id"] == "identity"]
+    if identity_rows:
+        return float(identity_rows[0]["pristine_score"])
+    scores = {float(row["pristine_score"]) for row in rows}
+    if len(scores) != 1:
+        raise ValueError(f"comparison has no stable pristine source score for {sample_id}")
+    return scores.pop()
+
+
 def _apply_changes(source: str, changes: tuple[dict[str, Any], ...]) -> str:
     output: list[str] = []
     cursor = 0
@@ -147,12 +160,7 @@ def run(
         detected = output_score >= threshold
         folded_output = fold_visual_variants(output)
         folded_score, folded_tokens = scorer.score_text(folded_output)
-        identity_row = next(
-            row
-            for row in payload["scored_rows"]
-            if row["sample_id"] == sample["sample_id"] and row["arm_id"] == "identity"
-        )
-        stored_score = float(identity_row["pristine_score"])
+        stored_score = _stored_source_score(payload["scored_rows"], sample["sample_id"])
         source_score, source_tokens = scorer.score_text(source)
         baseline_errors.append(abs(source_score - stored_score))
         rows.append(
