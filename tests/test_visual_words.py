@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from research.visual_words.benchmark import _stored_source_score
+from research.visual_words.benchmark import _greedy_minimize, _stored_source_score
 from research.visual_words.engine import fold_visual_variants, transform_text, visual_variant
 
 
@@ -69,3 +69,24 @@ def test_stored_source_score_rejects_inconsistent_non_identity_rows() -> None:
         assert "no stable pristine source score" in str(error)
     else:
         raise AssertionError("inconsistent pristine scores were accepted")
+
+
+def test_greedy_minimize_prefers_lower_token_output_inside_margin() -> None:
+    class Scorer:
+        scores = {"X Y": 0.1, "a Y": 0.2, "X b": 0.3, "a b": 0.9}
+        tokens = {"X Y": 8, "a Y": 10, "X b": 5, "a b": 4}
+
+        def score_text(self, text: str) -> tuple[float, int]:
+            return self.scores[text], self.tokens[text]
+
+    changes = (
+        {"start": 0, "end": 1, "source": "a", "output": "X"},
+        {"start": 2, "end": 3, "source": "b", "output": "Y"},
+    )
+
+    output, selected, score, evaluations = _greedy_minimize("a b", changes, Scorer(), 0.5)
+
+    assert output == "X b"
+    assert selected == (changes[0],)
+    assert score == 0.3
+    assert evaluations == 4

@@ -11,7 +11,8 @@ from .bitmap import BitmapFont, BitmapOracle
 from .engine import fold_visual_variants, transform_text
 
 
-BENCHMARK_ID = "visual-word-substitution-gate-v2-v1"
+BENCHMARK_ID = "visual-word-substitution-gate-v2-v2"
+DEFAULT_SAFETY_MARGIN = 0.005
 THRESHOLD_SOURCE = "evidence/cycle8-gate-v2-confirmation-1200000-n64-2026-08-27/detector-compare.json"
 DEFAULT_FONT_SPECS = (
     BitmapFont("DejaVu Sans", Path("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"), (12, 16, 24)),
@@ -94,26 +95,39 @@ def _apply_changes(source: str, changes: tuple[dict[str, Any], ...]) -> str:
     return "".join(output)
 
 
+def _changed_character_count(changes: tuple[dict[str, Any], ...]) -> int:
+    return sum(
+        left != right
+        for change in changes
+        for left, right in zip(change["source"], change["output"])
+    )
+
+
 def _greedy_minimize(
     source: str,
     changes: tuple[dict[str, Any], ...],
     scorer: ExactScorer,
-    threshold: float,
+    target_score: float,
 ) -> tuple[str, tuple[dict[str, Any], ...], float, int]:
     current = tuple(changes)
     evaluations = 0
     while current:
-        candidates: list[tuple[float, int, str]] = []
+        candidates: list[tuple[tuple[int, int, float], int]] = []
         for index in range(len(current)):
             candidate_changes = current[:index] + current[index + 1 :]
             candidate_text = _apply_changes(source, candidate_changes)
-            candidate_score, _ = scorer.score_text(candidate_text)
+            candidate_score, candidate_tokens = scorer.score_text(candidate_text)
             evaluations += 1
-            if candidate_score < threshold:
-                candidates.append((candidate_score, index, candidate_text))
+            if candidate_score < target_score:
+                objective = (
+                    candidate_tokens,
+                    _changed_character_count(candidate_changes),
+                    candidate_score,
+                )
+                candidates.append((objective, index))
         if not candidates:
             break
-        _, index, _ = min(candidates)
+        _, index = min(candidates)
         current = current[:index] + current[index + 1 :]
     output = _apply_changes(source, current)
     score, _ = scorer.score_text(output)
@@ -126,9 +140,13 @@ def run(
     *,
     oracle: BitmapOracle | None = None,
     scorer: ExactScorer | None = None,
+    safety_margin: float = DEFAULT_SAFETY_MARGIN,
 ) -> dict[str, Any]:
     payload = json.loads(compare_json.read_text(encoding="utf-8"))
     threshold = float(payload["threshold"])
+    if safety_margin < 0 or safety_margin >= threshold:
+        raise ValueError("safety_margin must be nonnegative and below the detector threshold")
+    target_score = threshold - safety_margin
     oracle = oracle or BitmapOracle(DEFAULT_FONT_SPECS)
     scorer = scorer or ExactScorer()
     word_cache: dict[str, bool] = {}
@@ -152,7 +170,7 @@ def run(
             for change in transform.changes
         )
         output, selected_changes, output_score, evaluations = _greedy_minimize(
-            source, changes, scorer, threshold
+            source, changes, scorer, target_score
         )
         minimizer_evaluations += evaluations
         output_tokens = len(scorer.tokenize(output))
@@ -186,11 +204,7 @@ def run(
                 "source_tokens": source_tokens,
                 "output_tokens": output_tokens,
                 "changed_words": len(selected_changes),
-                "changed_characters": sum(
-                    left != right
-                    for change in selected_changes
-                    for left, right in zip(change["source"], change["output"])
-                ),
+                "changed_characters": _changed_character_count(selected_changes),
                 "changes": selected_changes,
                 "output_sha256": _sha256_text(output),
             }
@@ -235,6 +249,8 @@ def run(
         "model": payload["model"],
         "model_revision": payload["model_revision"],
         "threshold": threshold,
+        "safety_margin": safety_margin,
+        "selection_threshold": target_score,
         "font_matrix": [
             {"name": font.name, "path": str(font.path), "sizes": list(font.sizes)}
             for font in DEFAULT_FONT_SPECS
@@ -256,8 +272,9 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Bitmap-verified visual word substitution benchmark")
     parser.add_argument("--compare-json", type=Path, default=Path(THRESHOLD_SOURCE))
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--safety-margin", type=float, default=DEFAULT_SAFETY_MARGIN)
     args = parser.parse_args()
-    report = run(args.compare_json)
+    report = run(args.compare_json, safety_margin=args.safety_margin)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(report, ensure_ascii=True, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     print(

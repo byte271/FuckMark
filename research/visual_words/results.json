@@ -1,7 +1,7 @@
 {
   "appearance_contract": "exact Pillow grayscale bitmap equality under the listed font paths, sizes, and BASIC layout engine; not a universal claim for every renderer",
   "baseline_score_max_abs_error": 0.0,
-  "benchmark_id": "visual-word-substitution-gate-v2-v1",
+  "benchmark_id": "visual-word-substitution-gate-v2-v2",
   "detector_access_used_for_selection": true,
   "font_matrix": [
     {
@@ -51,7 +51,7 @@
     }
   ],
   "mechanism_id": "word-level-cyrillic-visual-substitution-v1",
-  "minimizer_detector_evaluations": 67904,
+  "minimizer_detector_evaluations": 67509,
   "model": "openai-community/gpt2",
   "model_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
   "rows": [
@@ -83,26 +83,38 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 9,
-      "changed_words": 3,
+      "changed_characters": 5,
+      "changed_words": 5,
       "changes": [
         {
-          "end": 89,
-          "output": "n\u0435v\u0435r",
-          "source": "never",
-          "start": 84
+          "end": 41,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 39
         },
         {
-          "end": 188,
-          "output": "\u0441\u043ent\u0435\u0445t",
-          "source": "context",
-          "start": 181
+          "end": 44,
+          "output": "m\u0435",
+          "source": "me",
+          "start": 42
         },
         {
-          "end": 208,
-          "output": "g\u0435n\u0435r\u0430l",
-          "source": "general",
-          "start": 201
+          "end": 127,
+          "output": "\u043ef",
+          "source": "of",
+          "start": 125
+        },
+        {
+          "end": 151,
+          "output": "\u043ef",
+          "source": "of",
+          "start": 149
+        },
+        {
+          "end": 195,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 192
         }
       ],
       "dense_bitmap_equal": true,
@@ -118,9 +130,9 @@
       "folded_score": 0.6383417508417508,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5510953692771874,
-      "output_sha256": "b89de6aa03b80d1e71d6b84ed465d462b644dd08d4982be1a1470aa95015cf91",
-      "output_tokens": 81,
+      "output_score": 0.5451907131011609,
+      "output_sha256": "0bf3f66232f272ddf22b325c7ba5a084a19add529f3cfdd75d142615fb836f77",
+      "output_tokens": 71,
       "sample_id": "cycle8-1200000-00-general_explanatory-watermarked",
       "source_score": 0.6383417508417508,
       "source_tokens": 64,
@@ -154,20 +166,32 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 10,
-      "changed_words": 4,
+      "changed_characters": 7,
+      "changed_words": 7,
       "changes": [
         {
-          "end": 119,
-          "output": "mu\u0441h",
-          "source": "much",
-          "start": 115
+          "end": 6,
+          "output": "\u0430",
+          "source": "a",
+          "start": 5
         },
         {
-          "end": 156,
-          "output": "\u0415\u0430\u0441h",
-          "source": "Each",
-          "start": 152
+          "end": 31,
+          "output": "\u0430",
+          "source": "a",
+          "start": 30
+        },
+        {
+          "end": 126,
+          "output": "\u0430",
+          "source": "a",
+          "start": 125
+        },
+        {
+          "end": 161,
+          "output": "t\u0435st",
+          "source": "test",
+          "start": 157
         },
         {
           "end": 194,
@@ -176,10 +200,16 @@
           "start": 191
         },
         {
-          "end": 293,
-          "output": "\u0435\u0445\u0430m\u0440l\u0435",
-          "source": "example",
-          "start": 286
+          "end": 250,
+          "output": "f\u043er",
+          "source": "for",
+          "start": 247
+        },
+        {
+          "end": 280,
+          "output": "\u0430",
+          "source": "a",
+          "start": 279
         }
       ],
       "dense_bitmap_equal": true,
@@ -195,9 +225,9 @@
       "folded_score": 0.6804057524396507,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5500273000273,
-      "output_sha256": "4c6126e47b73e40db21d25c1e64de73505df9ccbd943f1ae280a0c6660848c30",
-      "output_tokens": 79,
+      "output_score": 0.5490777338603425,
+      "output_sha256": "26ad9d2e74691326d8ddf152cf2cebe77e32e332efd39c0549dd253436c39b71",
+      "output_tokens": 73,
       "sample_id": "cycle8-1200000-01-technical_explanation-watermarked",
       "source_score": 0.6804057524396507,
       "source_tokens": 64,
@@ -231,9 +261,15 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 6,
-      "changed_words": 3,
+      "changed_characters": 4,
+      "changed_words": 4,
       "changes": [
+        {
+          "end": 48,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 46
+        },
         {
           "end": 81,
           "output": "t\u043e",
@@ -241,16 +277,16 @@
           "start": 79
         },
         {
+          "end": 123,
+          "output": "\u0430",
+          "source": "a",
+          "start": 122
+        },
+        {
           "end": 204,
           "output": "t\u043e",
           "source": "to",
           "start": 202
-        },
-        {
-          "end": 278,
-          "output": "und\u0435rst\u0430nd\u0430bl\u0435",
-          "source": "understandable",
-          "start": 264
         }
       ],
       "dense_bitmap_equal": true,
@@ -266,9 +302,9 @@
       "folded_score": 0.6338804713804714,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5489177489177489,
-      "output_sha256": "b2b47a3f1a2a6183257e01fc9e0883b710dffe3a5d42cae87d9321cc989ca59c",
-      "output_tokens": 74,
+      "output_score": 0.5472301136363636,
+      "output_sha256": "4e39c82d7fa503e55589f68d7f46df1a53b4a9ef90589914ecbec84a3fb14371",
+      "output_tokens": 68,
       "sample_id": "cycle8-1200000-02-conversational_prose-watermarked",
       "source_score": 0.6338804713804714,
       "source_tokens": 64,
@@ -302,26 +338,32 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 8,
-      "changed_words": 3,
+      "changed_characters": 4,
+      "changed_words": 4,
       "changes": [
         {
-          "end": 31,
-          "output": "s\u0435nt\u0435n\u0441\u0435",
-          "source": "sentence",
-          "start": 23
+          "end": 44,
+          "output": "us\u0435",
+          "source": "use",
+          "start": 41
         },
         {
-          "end": 186,
-          "output": "\u0422h\u0435",
-          "source": "The",
-          "start": 183
+          "end": 103,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 100
         },
         {
-          "end": 208,
-          "output": "d\u0430t\u0430",
-          "source": "data",
-          "start": 204
+          "end": 150,
+          "output": "us\u0435",
+          "source": "use",
+          "start": 147
+        },
+        {
+          "end": 196,
+          "output": "\u0430",
+          "source": "a",
+          "start": 195
         }
       ],
       "dense_bitmap_equal": true,
@@ -337,9 +379,9 @@
       "folded_score": 0.6308080808080807,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5390712682379349,
-      "output_sha256": "8b397a40aadf8f2bdbbbb1a2bcb8361bcb25e8da117d702e8759c1b4db675607",
-      "output_tokens": 76,
+      "output_score": 0.5437578914141414,
+      "output_sha256": "35282f0a7ebed90c414c1d3e5b93d2ec3de6c7fbe4faa2c8a9bab56794731486",
+      "output_tokens": 68,
       "sample_id": "cycle8-1200000-03-structured_instructional-watermarked",
       "source_score": 0.6308080808080807,
       "source_tokens": 64,
@@ -374,19 +416,37 @@
     {
       "bitmap_equal": true,
       "changed_characters": 5,
-      "changed_words": 2,
+      "changed_words": 5,
       "changes": [
         {
-          "end": 36,
-          "output": "\u0440r\u043ebl\u0435m",
-          "source": "problem",
-          "start": 29
+          "end": 6,
+          "output": "\u0430",
+          "source": "a",
+          "start": 5
         },
         {
-          "end": 127,
-          "output": "g\u043e\u043ed",
-          "source": "good",
-          "start": 123
+          "end": 14,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 12
+        },
+        {
+          "end": 41,
+          "output": "us\u0435",
+          "source": "use",
+          "start": 38
+        },
+        {
+          "end": 65,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 62
+        },
+        {
+          "end": 247,
+          "output": "\u0430",
+          "source": "a",
+          "start": 246
         }
       ],
       "dense_bitmap_equal": true,
@@ -402,9 +462,9 @@
       "folded_score": 0.6161157024793388,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5371794871794872,
-      "output_sha256": "8cc688063317071a94416426c118094a610b395d219f62d24eebe836c41d7e16",
-      "output_tokens": 73,
+      "output_score": 0.5478194644861312,
+      "output_sha256": "3973be817c2c39fa5706bf2ea3e3ae5a5598c678784b1b190dc0c2fd6cc41a26",
+      "output_tokens": 69,
       "sample_id": "cycle8-1200000-04-general_explanatory-watermarked",
       "source_score": 0.6161157024793388,
       "source_tokens": 64,
@@ -438,8 +498,8 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 3,
-      "changed_words": 3,
+      "changed_characters": 5,
+      "changed_words": 5,
       "changes": [
         {
           "end": 23,
@@ -448,16 +508,28 @@
           "start": 21
         },
         {
-          "end": 111,
-          "output": "t\u0435st",
-          "source": "test",
-          "start": 107
+          "end": 52,
+          "output": "\u0430",
+          "source": "a",
+          "start": 51
         },
         {
           "end": 126,
           "output": "tw\u043e",
           "source": "two",
           "start": 123
+        },
+        {
+          "end": 205,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 202
+        },
+        {
+          "end": 263,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 260
         }
       ],
       "dense_bitmap_equal": true,
@@ -473,9 +545,9 @@
       "folded_score": 0.6247895622895623,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.548019255050505,
-      "output_sha256": "d3495469709a5e743f68df0ff0e071409ce1c0cc0dd12f9b93ddf228e0d4ab91",
-      "output_tokens": 68,
+      "output_score": 0.546891996891997,
+      "output_sha256": "24492524fdc245a788ce29c74f52c390875f0090bf6e022ffbefac8fd1e40817",
+      "output_tokens": 69,
       "sample_id": "cycle8-1200000-05-technical_explanation-watermarked",
       "source_score": 0.6247895622895623,
       "source_tokens": 64,
@@ -509,32 +581,44 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 10,
-      "changed_words": 4,
+      "changed_characters": 6,
+      "changed_words": 6,
       "changes": [
         {
-          "end": 82,
-          "output": "\u0435\u0445\u0440\u0435\u0441t\u0435d",
-          "source": "expected",
-          "start": 74
+          "end": 62,
+          "output": "W\u0435",
+          "source": "We",
+          "start": 60
         },
         {
-          "end": 128,
-          "output": "\u0430b\u043eut",
-          "source": "about",
-          "start": 123
-        },
-        {
-          "end": 150,
-          "output": "\u0430nd",
-          "source": "and",
-          "start": 147
+          "end": 91,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 88
         },
         {
           "end": 153,
           "output": "w\u0435",
           "source": "we",
           "start": 151
+        },
+        {
+          "end": 177,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 175
+        },
+        {
+          "end": 205,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 202
+        },
+        {
+          "end": 280,
+          "output": "\u0430",
+          "source": "a",
+          "start": 279
         }
       ],
       "dense_bitmap_equal": true,
@@ -550,9 +634,9 @@
       "folded_score": 0.6392740969012155,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5496969696969697,
-      "output_sha256": "f1a0d5dd20c28a1f7fa103017f28932f0ca2dae657695b661388945095c2f43a",
-      "output_tokens": 80,
+      "output_score": 0.5416860916860917,
+      "output_sha256": "c16fbd297034ef9f2cd765736da221480f69a5fd468a2c9f7df6d14516d25c13",
+      "output_tokens": 70,
       "sample_id": "cycle8-1200000-06-conversational_prose-watermarked",
       "source_score": 0.6392740969012155,
       "source_tokens": 64,
@@ -586,26 +670,26 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 4,
+      "changed_characters": 3,
       "changed_words": 3,
       "changes": [
         {
-          "end": 100,
-          "output": "\u0430nsw\u0435rs",
-          "source": "answers",
-          "start": 93
+          "end": 38,
+          "output": "us\u0435",
+          "source": "use",
+          "start": 35
         },
         {
-          "end": 112,
-          "output": "th\u0430t",
-          "source": "that",
-          "start": 108
+          "end": 57,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 54
         },
         {
-          "end": 143,
-          "output": "w\u043erk",
-          "source": "work",
-          "start": 139
+          "end": 114,
+          "output": "\u0430",
+          "source": "a",
+          "start": 113
         }
       ],
       "dense_bitmap_equal": true,
@@ -621,9 +705,9 @@
       "folded_score": 0.6302498670919723,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5391979496457108,
-      "output_sha256": "f8289ff76dd16588c788614e704521f4a9b7442df220ee725b813c062e42a43a",
-      "output_tokens": 74,
+      "output_score": 0.5444444444444444,
+      "output_sha256": "0d911e5e5ea463031c5ec2c4d51ffcaca3da96fffc67f326e2c6c4e6fffac9be",
+      "output_tokens": 67,
       "sample_id": "cycle8-1200000-07-structured_instructional-watermarked",
       "source_score": 0.6302498670919723,
       "source_tokens": 64,
@@ -657,20 +741,38 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 6,
-      "changed_words": 2,
+      "changed_characters": 5,
+      "changed_words": 5,
       "changes": [
         {
-          "end": 55,
-          "output": "\u0440ur\u0440\u043es\u0435",
-          "source": "purpose",
-          "start": 48
+          "end": 28,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 25
         },
         {
-          "end": 202,
-          "output": "\u0430r\u0435",
-          "source": "are",
-          "start": 199
+          "end": 78,
+          "output": "n\u043et",
+          "source": "not",
+          "start": 75
+        },
+        {
+          "end": 81,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 79
+        },
+        {
+          "end": 147,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 145
+        },
+        {
+          "end": 293,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 290
         }
       ],
       "dense_bitmap_equal": true,
@@ -686,9 +788,9 @@
       "folded_score": 0.6155413786992734,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5513085399449036,
-      "output_sha256": "3f14f1fcf020e063ada6d87c71381a627441fec7aa8fc494754eee1e48c57a41",
-      "output_tokens": 73,
+      "output_score": 0.5517877184543851,
+      "output_sha256": "f818cbfe86fe84343125e175d69dd5ea16e5639251ff943d939b02f5c994dff2",
+      "output_tokens": 70,
       "sample_id": "cycle8-1200000-08-general_explanatory-watermarked",
       "source_score": 0.6155413786992734,
       "source_tokens": 64,
@@ -722,14 +824,20 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 2,
-      "changed_words": 2,
+      "changed_characters": 3,
+      "changed_words": 3,
       "changes": [
         {
           "end": 82,
           "output": "t\u043e",
           "source": "to",
           "start": 80
+        },
+        {
+          "end": 86,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 83
         },
         {
           "end": 127,
@@ -751,9 +859,9 @@
       "folded_score": 0.5864448051948052,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5555990943921978,
-      "output_sha256": "f0294a7d741e505f99502da7d2c6b5c78cfdb03d65e980ca5367020aa1a302be",
-      "output_tokens": 66,
+      "output_score": 0.5387626262626263,
+      "output_sha256": "1651d4ade2abefbf66242fdf67db568a91b3f6f2c1830ea2ed6f979522e4f3fa",
+      "output_tokens": 67,
       "sample_id": "cycle8-1200000-09-technical_explanation-watermarked",
       "source_score": 0.5864448051948052,
       "source_tokens": 64,
@@ -791,10 +899,10 @@
       "changed_words": 4,
       "changes": [
         {
-          "end": 24,
-          "output": "f\u043er",
-          "source": "for",
-          "start": 21
+          "end": 54,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 51
         },
         {
           "end": 159,
@@ -828,9 +936,9 @@
       "folded_score": 0.6630471380471381,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5416083916083916,
-      "output_sha256": "ac781e45d0576055ccbd93338bf51cc7df678fd5900b74fbcb42ca6ba0f44efe",
-      "output_tokens": 69,
+      "output_score": 0.5448626893939393,
+      "output_sha256": "4afba2a53bd93e286f3b04bb6235c64e5f615bfa7658ddabe4e55f16d539c5fd",
+      "output_tokens": 68,
       "sample_id": "cycle8-1200000-10-conversational_prose-watermarked",
       "source_score": 0.6630471380471381,
       "source_tokens": 64,
@@ -864,26 +972,50 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 5,
-      "changed_words": 3,
+      "changed_characters": 7,
+      "changed_words": 7,
       "changes": [
         {
-          "end": 126,
-          "output": "w\u043erk",
-          "source": "work",
-          "start": 122
+          "end": 17,
+          "output": "\u0430",
+          "source": "a",
+          "start": 16
         },
         {
-          "end": 196,
-          "output": "\u043er",
-          "source": "or",
-          "start": 194
+          "end": 52,
+          "output": "\u0430",
+          "source": "a",
+          "start": 51
         },
         {
-          "end": 224,
-          "output": "und\u0435rst\u043e\u043ed",
-          "source": "understood",
-          "start": 214
+          "end": 78,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 75
+        },
+        {
+          "end": 134,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 131
+        },
+        {
+          "end": 160,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 157
+        },
+        {
+          "end": 213,
+          "output": "b\u0435",
+          "source": "be",
+          "start": 211
+        },
+        {
+          "end": 270,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 268
         }
       ],
       "dense_bitmap_equal": true,
@@ -899,9 +1031,9 @@
       "folded_score": 0.6565656565656565,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5536349409588847,
-      "output_sha256": "90cc69900c4c2338c881b69bc1406b7fd307cbc46431811c421654a37549e23f",
-      "output_tokens": 75,
+      "output_score": 0.5434946479722599,
+      "output_sha256": "cc0276aa5042bada56259236d92d550cf7b5c45cedf898cae4080b9a0b65c925",
+      "output_tokens": 71,
       "sample_id": "cycle8-1200000-11-structured_instructional-watermarked",
       "source_score": 0.6565656565656565,
       "source_tokens": 64,
@@ -909,9 +1041,16 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 0,
-      "changed_words": 0,
-      "changes": [],
+      "changed_characters": 1,
+      "changed_words": 1,
+      "changes": [
+        {
+          "end": 156,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 153
+        }
+      ],
       "dense_bitmap_equal": true,
       "dense_changed_characters": 53,
       "dense_changed_words": 33,
@@ -925,9 +1064,9 @@
       "folded_score": 0.5552072448624172,
       "folded_tokens": 64,
       "label": "unwatermarked",
-      "output_score": 0.5552072448624172,
-      "output_sha256": "d113911ae080cef09b978eb092e3b1e79c7a49e2543d68234b855cb5fac7247e",
-      "output_tokens": 64,
+      "output_score": 0.5351465474416294,
+      "output_sha256": "bb2d5f30c61cfd3fdcda025ca50f3ecd1ddd26f3a29bbb19f7ca977aa1479bc5",
+      "output_tokens": 65,
       "sample_id": "cycle8-1200000-12-general_explanatory-unwatermarked",
       "source_score": 0.5552072448624172,
       "source_tokens": 64,
@@ -935,20 +1074,32 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 9,
-      "changed_words": 2,
+      "changed_characters": 4,
+      "changed_words": 4,
       "changes": [
         {
-          "end": 48,
-          "output": "r\u0435\u0440\u0435\u0430t",
-          "source": "repeat",
-          "start": 42
+          "end": 24,
+          "output": "\u0430",
+          "source": "a",
+          "start": 23
         },
         {
-          "end": 105,
-          "output": "\u0415\u0445\u0430m\u0440l\u0435",
-          "source": "Example",
-          "start": 98
+          "end": 57,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 54
+        },
+        {
+          "end": 182,
+          "output": "\u0430",
+          "source": "a",
+          "start": 181
+        },
+        {
+          "end": 213,
+          "output": "\u0430",
+          "source": "a",
+          "start": 212
         }
       ],
       "dense_bitmap_equal": true,
@@ -964,9 +1115,9 @@
       "folded_score": 0.6362794612794612,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5496748304967483,
-      "output_sha256": "6a1af63599b888bdda46bac0c1715c3b01db88530ddc3392dbdc3f2ba2cfaa3f",
-      "output_tokens": 77,
+      "output_score": 0.5497553661616161,
+      "output_sha256": "15b37290b5aef20c2765b502c37814f93f6d049f7ae85bc6dc3b15bb8756ab3a",
+      "output_tokens": 68,
       "sample_id": "cycle8-1200000-12-general_explanatory-watermarked",
       "source_score": 0.6362794612794612,
       "source_tokens": 64,
@@ -1000,26 +1151,26 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 7,
+      "changed_characters": 4,
       "changed_words": 4,
       "changes": [
         {
-          "end": 33,
-          "output": "th\u0435",
-          "source": "the",
-          "start": 30
-        },
-        {
-          "end": 62,
-          "output": "d\u0435m\u043enstr\u0430t\u0435",
-          "source": "demonstrate",
-          "start": 51
+          "end": 50,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 48
         },
         {
           "end": 79,
           "output": "th\u0435",
           "source": "the",
           "start": 76
+        },
+        {
+          "end": 144,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 141
         },
         {
           "end": 184,
@@ -1041,9 +1192,9 @@
       "folded_score": 0.6461700336700337,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5416844501351543,
-      "output_sha256": "eaa59b90e5dbe8436a4e9e100493e15b14b8b0fe6f35c3d61f8322268ec9dea8",
-      "output_tokens": 75,
+      "output_score": 0.5500710227272727,
+      "output_sha256": "ae68cb589ef18f7557a14f773e2850dd73abaa13b96db68f9927472e5abbeb08",
+      "output_tokens": 68,
       "sample_id": "cycle8-1200000-13-technical_explanation-watermarked",
       "source_score": 0.6461700336700337,
       "source_tokens": 64,
@@ -1077,32 +1228,50 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 10,
-      "changed_words": 4,
+      "changed_characters": 7,
+      "changed_words": 7,
       "changes": [
         {
-          "end": 29,
-          "output": "r\u0435\u0430d\u0435r",
-          "source": "reader",
-          "start": 23
+          "end": 22,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 19
         },
         {
-          "end": 150,
-          "output": "h\u0435l\u0440ful",
-          "source": "helpful",
-          "start": 143
+          "end": 62,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 59
         },
         {
-          "end": 170,
-          "output": "m\u043er\u0435",
-          "source": "more",
-          "start": 166
+          "end": 120,
+          "output": "\u0430",
+          "source": "a",
+          "start": 119
         },
         {
-          "end": 255,
-          "output": "f\u0430\u0441t\u043er",
-          "source": "factor",
-          "start": 249
+          "end": 142,
+          "output": "b\u0435",
+          "source": "be",
+          "start": 140
+        },
+        {
+          "end": 175,
+          "output": "\u0430",
+          "source": "a",
+          "start": 174
+        },
+        {
+          "end": 212,
+          "output": "th\u0430t",
+          "source": "that",
+          "start": 208
+        },
+        {
+          "end": 300,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 297
         }
       ],
       "dense_bitmap_equal": true,
@@ -1118,9 +1287,9 @@
       "folded_score": 0.6494107744107744,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5396825396825397,
-      "output_sha256": "927e1c4eb48984477e70c3fe0720c1f47893239b1a3d27a16a9f0626e0a24b63",
-      "output_tokens": 81,
+      "output_score": 0.5502450980392156,
+      "output_sha256": "54c7c8b119957accf351b719719237106112ba820bce55254489e4e3e0eced1f",
+      "output_tokens": 72,
       "sample_id": "cycle8-1200000-14-conversational_prose-watermarked",
       "source_score": 0.6494107744107744,
       "source_tokens": 64,
@@ -1155,7 +1324,7 @@
     {
       "bitmap_equal": true,
       "changed_characters": 3,
-      "changed_words": 2,
+      "changed_words": 3,
       "changes": [
         {
           "end": 12,
@@ -1164,10 +1333,16 @@
           "start": 9
         },
         {
-          "end": 155,
-          "output": "m\u043er\u0435",
-          "source": "more",
-          "start": 151
+          "end": 49,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 46
+        },
+        {
+          "end": 208,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 205
         }
       ],
       "dense_bitmap_equal": true,
@@ -1183,9 +1358,9 @@
       "folded_score": 0.6283767911674889,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5414562289562289,
-      "output_sha256": "40ff66d724be87717dc50a3e3fb743c46467ba75efdfa4f8a191e265c972ec1a",
-      "output_tokens": 68,
+      "output_score": 0.5469916556873078,
+      "output_sha256": "5e8298aa461722397b548ebff2ab4e4b0aea774783063f86e104bdd2a420bee4",
+      "output_tokens": 67,
       "sample_id": "cycle8-1200000-15-structured_instructional-watermarked",
       "source_score": 0.6283767911674889,
       "source_tokens": 64,
@@ -1220,7 +1395,7 @@
     {
       "bitmap_equal": true,
       "changed_characters": 3,
-      "changed_words": 2,
+      "changed_words": 3,
       "changes": [
         {
           "end": 28,
@@ -1229,10 +1404,16 @@
           "start": 27
         },
         {
-          "end": 164,
-          "output": "f\u043erm\u0430t",
-          "source": "format",
-          "start": 158
+          "end": 65,
+          "output": "Us\u0435",
+          "source": "Use",
+          "start": 62
+        },
+        {
+          "end": 67,
+          "output": "\u0430",
+          "source": "a",
+          "start": 66
         }
       ],
       "dense_bitmap_equal": true,
@@ -1248,9 +1429,9 @@
       "folded_score": 0.602979797979798,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5444798865851497,
-      "output_sha256": "b26db400cae506014625307f14b26656ce292fd169ac8a1b814be08f784cc8f0",
-      "output_tokens": 69,
+      "output_score": 0.543786075036075,
+      "output_sha256": "0624525a0c101d8283f4d1522836b3f3c6f4714525880f5ef63d2d851ab8357f",
+      "output_tokens": 67,
       "sample_id": "cycle8-1200000-16-general_explanatory-watermarked",
       "source_score": 0.602979797979798,
       "source_tokens": 64,
@@ -1284,32 +1465,50 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 11,
-      "changed_words": 4,
+      "changed_characters": 7,
+      "changed_words": 7,
       "changes": [
         {
-          "end": 119,
-          "output": "\u0435\u0430\u0441h",
-          "source": "each",
-          "start": 115
+          "end": 6,
+          "output": "\u0430",
+          "source": "a",
+          "start": 5
         },
         {
-          "end": 135,
-          "output": "\u0415\u0445\u0430m\u0440l\u0435",
-          "source": "Example",
-          "start": 128
+          "end": 34,
+          "output": "\u0430n",
+          "source": "an",
+          "start": 32
         },
         {
-          "end": 142,
-          "output": "\u0422h\u0435",
-          "source": "The",
-          "start": 139
+          "end": 72,
+          "output": "tw\u043e",
+          "source": "two",
+          "start": 69
         },
         {
-          "end": 246,
-          "output": "Wh\u0435n",
-          "source": "When",
-          "start": 242
+          "end": 114,
+          "output": "f\u043er",
+          "source": "for",
+          "start": 111
+        },
+        {
+          "end": 164,
+          "output": "b\u0435",
+          "source": "be",
+          "start": 162
+        },
+        {
+          "end": 172,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 170
+        },
+        {
+          "end": 250,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 247
         }
       ],
       "dense_bitmap_equal": true,
@@ -1325,9 +1524,9 @@
       "folded_score": 0.6490326998801575,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5442411124229306,
-      "output_sha256": "42db79eb905163314a76d044ae6a05947a8272bbce95e8d17dbbec3e84515e28",
-      "output_tokens": 81,
+      "output_score": 0.550393642305407,
+      "output_sha256": "e872d7555b1db802f7b13b9ed28f95b8fd332943445b65a5659f62979da49972",
+      "output_tokens": 73,
       "sample_id": "cycle8-1200000-17-technical_explanation-watermarked",
       "source_score": 0.6490326998801575,
       "source_tokens": 64,
@@ -1361,8 +1560,8 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 5,
-      "changed_words": 3,
+      "changed_characters": 4,
+      "changed_words": 4,
       "changes": [
         {
           "end": 13,
@@ -1371,16 +1570,22 @@
           "start": 12
         },
         {
-          "end": 28,
-          "output": "\u0430b\u043eut",
-          "source": "about",
-          "start": 23
+          "end": 50,
+          "output": "us\u0435",
+          "source": "use",
+          "start": 47
         },
         {
-          "end": 120,
-          "output": "m\u0430k\u0435",
-          "source": "make",
-          "start": 116
+          "end": 87,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 84
+        },
+        {
+          "end": 217,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 215
         }
       ],
       "dense_bitmap_equal": true,
@@ -1396,9 +1601,9 @@
       "folded_score": 0.6225671347622567,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5374357611199716,
-      "output_sha256": "70fe3ff097145df50dd26a38537dafb5009b15651f516bfc6b8701ca3bdcebc9",
-      "output_tokens": 72,
+      "output_score": 0.5402662993572084,
+      "output_sha256": "cb80e15214ee7cb23a50c415840f57dd87aa542b2e8a84b480d377e58ed9aa3b",
+      "output_tokens": 68,
       "sample_id": "cycle8-1200000-18-conversational_prose-watermarked",
       "source_score": 0.6225671347622567,
       "source_tokens": 64,
@@ -1436,10 +1641,10 @@
       "changed_words": 1,
       "changes": [
         {
-          "end": 140,
-          "output": "f\u043er",
-          "source": "for",
-          "start": 137
+          "end": 25,
+          "output": "\u0430nd",
+          "source": "and",
+          "start": 22
         }
       ],
       "dense_bitmap_equal": true,
@@ -1455,8 +1660,8 @@
       "folded_score": 0.5587492572786691,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5299873737373737,
-      "output_sha256": "37c180d0ba4d2588b5d4b0eb0417bf2e209a18eaaaccbdb9e383ca4af20ffb40",
+      "output_score": 0.5258136924803591,
+      "output_sha256": "6aa84379a42ca43fb5b19cb4811d1b938e0ffd23de6f6965bfee52f776df2385",
       "output_tokens": 66,
       "sample_id": "cycle8-1200000-19-structured_instructional-watermarked",
       "source_score": 0.5587492572786691,
@@ -1491,20 +1696,32 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 8,
-      "changed_words": 2,
+      "changed_characters": 4,
+      "changed_words": 4,
       "changes": [
         {
-          "end": 34,
-          "output": "\u0440j\u043ehns\u043en",
-          "source": "pjohnson",
-          "start": 26
+          "end": 9,
+          "output": "htt\u0440",
+          "source": "http",
+          "start": 5
         },
         {
-          "end": 133,
-          "output": "\u0415\u0445\u0430m\u0440l\u0435",
-          "source": "Example",
-          "start": 126
+          "end": 24,
+          "output": "\u0435du",
+          "source": "edu",
+          "start": 21
+        },
+        {
+          "end": 115,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 112
+        },
+        {
+          "end": 146,
+          "output": "\u0430",
+          "source": "a",
+          "start": 145
         }
       ],
       "dense_bitmap_equal": true,
@@ -1520,9 +1737,9 @@
       "folded_score": 0.6116071428571429,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5438442394964135,
-      "output_sha256": "f847035a0d675bbb78884d1aa21b6a242d6636c4b311b622831a6178b518110d",
-      "output_tokens": 76,
+      "output_score": 0.5440516273849607,
+      "output_sha256": "6db8534da656a54c41fa467b78a9c8e7665c209cec13402a30412ab131a6f6c3",
+      "output_tokens": 68,
       "sample_id": "cycle8-1200000-20-general_explanatory-watermarked",
       "source_score": 0.6116071428571429,
       "source_tokens": 64,
@@ -1556,14 +1773,20 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 5,
-      "changed_words": 1,
+      "changed_characters": 2,
+      "changed_words": 2,
       "changes": [
         {
-          "end": 116,
-          "output": "\u0441\u043em\u0440l\u0435t\u0435d",
-          "source": "completed",
-          "start": 107
+          "end": 69,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 66
+        },
+        {
+          "end": 86,
+          "output": "\u0430",
+          "source": "a",
+          "start": 85
         }
       ],
       "dense_bitmap_equal": true,
@@ -1579,9 +1802,9 @@
       "folded_score": 0.5965105601469238,
       "folded_tokens": 61,
       "label": "watermarked",
-      "output_score": 0.5529119318181818,
-      "output_sha256": "240d5b2e254fb6d26c9acf66979da0fc4873b43f3ddcec78b1fb3a982cdbb8d5",
-      "output_tokens": 70,
+      "output_score": 0.5428849902534113,
+      "output_sha256": "d7a3a462a4d4563c51b9316bc4a8a6e518994bd98829921f15ac02df184fc573",
+      "output_tokens": 63,
       "sample_id": "cycle8-1200000-21-technical_explanation-watermarked",
       "source_score": 0.5965105601469238,
       "source_tokens": 61,
@@ -1615,26 +1838,32 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 11,
-      "changed_words": 3,
+      "changed_characters": 4,
+      "changed_words": 4,
       "changes": [
         {
-          "end": 39,
-          "output": "K\u0435\u0435\u0440",
-          "source": "Keep",
-          "start": 35
+          "end": 43,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 40
         },
         {
-          "end": 187,
-          "output": "r\u0435\u0440\u0435\u0430t",
-          "source": "repeat",
-          "start": 181
+          "end": 91,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 88
         },
         {
-          "end": 211,
-          "output": "s\u0435nt\u0435n\u0441\u0435",
-          "source": "sentence",
-          "start": 203
+          "end": 107,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 105
+        },
+        {
+          "end": 253,
+          "output": "\u0430",
+          "source": "a",
+          "start": 252
         }
       ],
       "dense_bitmap_equal": true,
@@ -1650,9 +1879,9 @@
       "folded_score": 0.6464646464646464,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5389309764309764,
-      "output_sha256": "6db96301b71aa79f3db834b2e74abc613ed8ff2057ae97a5705818e11304820e",
-      "output_tokens": 78,
+      "output_score": 0.5499037999037999,
+      "output_sha256": "19c4e2e85e2744ddc0a8c711f608265fd28c7401c51e22a909f3b2718bc86851",
+      "output_tokens": 68,
       "sample_id": "cycle8-1200000-22-conversational_prose-watermarked",
       "source_score": 0.6464646464646464,
       "source_tokens": 64,
@@ -1690,22 +1919,22 @@
       "changed_words": 3,
       "changes": [
         {
+          "end": 77,
+          "output": "Us\u0435",
+          "source": "Use",
+          "start": 74
+        },
+        {
           "end": 156,
           "output": "Us\u0435",
           "source": "Use",
           "start": 153
         },
         {
-          "end": 173,
-          "output": "t\u043e",
-          "source": "to",
-          "start": 171
-        },
-        {
-          "end": 244,
-          "output": "\u043ef",
-          "source": "of",
-          "start": 242
+          "end": 184,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 181
         }
       ],
       "dense_bitmap_equal": true,
@@ -1721,9 +1950,9 @@
       "folded_score": 0.6350168350168349,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5428109217171717,
-      "output_sha256": "171d8abd2d8b74dd7de3980ca1293cc87ecdd52bf46c9462c8978c8fd5a745f7",
-      "output_tokens": 68,
+      "output_score": 0.5496232162898829,
+      "output_sha256": "e9b5cb4f6e446726598d741b82e1efcf8c183e2cc863f92ca69314df4accffc0",
+      "output_tokens": 67,
       "sample_id": "cycle8-1200000-23-structured_instructional-watermarked",
       "source_score": 0.6350168350168349,
       "source_tokens": 64,
@@ -1757,26 +1986,32 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 6,
-      "changed_words": 3,
+      "changed_characters": 4,
+      "changed_words": 4,
       "changes": [
         {
-          "end": 65,
-          "output": "\u043er",
-          "source": "or",
-          "start": 63
+          "end": 88,
+          "output": "b\u0435",
+          "source": "be",
+          "start": 86
         },
         {
-          "end": 97,
-          "output": "r\u0435\u0440\u043ert\u0435d",
-          "source": "reported",
-          "start": 89
+          "end": 133,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 130
         },
         {
           "end": 169,
           "output": "\u043er",
           "source": "or",
           "start": 167
+        },
+        {
+          "end": 200,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 197
         }
       ],
       "dense_bitmap_equal": true,
@@ -1792,9 +2027,9 @@
       "folded_score": 0.6401515151515151,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5402236652236653,
-      "output_sha256": "488bd2845c7d89f90ecf010f1e055d4988bea4dbeed32a7c52aa9d0bcb0763dd",
-      "output_tokens": 74,
+      "output_score": 0.5482905982905982,
+      "output_sha256": "ad228dadc6648edc0c01f099a01303706855c937d15669c75583ecf039e4b3f6",
+      "output_tokens": 69,
       "sample_id": "cycle8-1200000-24-general_explanatory-watermarked",
       "source_score": 0.6401515151515151,
       "source_tokens": 64,
@@ -1828,20 +2063,20 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 3,
+      "changed_characters": 2,
       "changed_words": 2,
       "changes": [
         {
-          "end": 20,
-          "output": "g\u0430t\u0435",
-          "source": "gate",
-          "start": 16
-        },
-        {
-          "end": 217,
+          "end": 29,
           "output": "\u0430nd",
           "source": "and",
-          "start": 214
+          "start": 26
+        },
+        {
+          "end": 119,
+          "output": "t\u0435st",
+          "source": "test",
+          "start": 115
         }
       ],
       "dense_bitmap_equal": true,
@@ -1857,9 +2092,9 @@
       "folded_score": 0.6123737373737373,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5405934343434343,
-      "output_sha256": "d05c59f9bd8b77d8a7494a02ce0b210b79309e1c0dc41492e87ce90b03d09162",
-      "output_tokens": 69,
+      "output_score": 0.537689393939394,
+      "output_sha256": "ef673f461926e0f63b79cade6daec1ca82a788e2dd79320a6037c47ada417ec9",
+      "output_tokens": 68,
       "sample_id": "cycle8-1200000-25-technical_explanation-watermarked",
       "source_score": 0.6123737373737373,
       "source_tokens": 64,
@@ -1893,44 +2128,44 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 10,
+      "changed_characters": 7,
       "changed_words": 7,
       "changes": [
         {
-          "end": 71,
-          "output": "b\u0435st",
-          "source": "best",
-          "start": 67
-        },
-        {
-          "end": 85,
-          "output": "n\u043et",
-          "source": "not",
-          "start": 82
-        },
-        {
-          "end": 145,
-          "output": "m\u043er\u0435",
-          "source": "more",
-          "start": 141
-        },
-        {
-          "end": 204,
-          "output": "h\u0430v\u0435",
-          "source": "have",
-          "start": 200
-        },
-        {
-          "end": 206,
+          "end": 6,
           "output": "\u0430",
           "source": "a",
-          "start": 205
+          "start": 5
         },
         {
-          "end": 211,
-          "output": "g\u043e\u043ed",
-          "source": "good",
-          "start": 207
+          "end": 42,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 39
+        },
+        {
+          "end": 81,
+          "output": "D\u043e",
+          "source": "Do",
+          "start": 79
+        },
+        {
+          "end": 92,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 90
+        },
+        {
+          "end": 95,
+          "output": "b\u0435",
+          "source": "be",
+          "start": 93
+        },
+        {
+          "end": 199,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 197
         },
         {
           "end": 246,
@@ -1952,9 +2187,9 @@
       "folded_score": 0.678030303030303,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5486964236964237,
-      "output_sha256": "eeade95b9a09dc60efdc2508a56ed1c3f2c66359f5e61cd161e49a4293b97e6f",
-      "output_tokens": 79,
+      "output_score": 0.5492235790743254,
+      "output_sha256": "a8f3fb2ea74c56d3ecc1f2f03a6d10fa9b1d808e2dadbf6d35d3c9644c5a93df",
+      "output_tokens": 71,
       "sample_id": "cycle8-1200000-26-conversational_prose-watermarked",
       "source_score": 0.678030303030303,
       "source_tokens": 64,
@@ -1988,14 +2223,26 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 2,
-      "changed_words": 1,
+      "changed_characters": 3,
+      "changed_words": 3,
       "changes": [
         {
-          "end": 26,
-          "output": "st\u0435\u0440",
-          "source": "step",
-          "start": 22
+          "end": 16,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 13
+        },
+        {
+          "end": 188,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 186
+        },
+        {
+          "end": 197,
+          "output": "\u0430",
+          "source": "a",
+          "start": 196
         }
       ],
       "dense_bitmap_equal": true,
@@ -2011,9 +2258,9 @@
       "folded_score": 0.5974747474747475,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5565753690753691,
-      "output_sha256": "1dc9c2018ef10eddad4600445d739641b803aa45192597f84cffb9e5c3406575",
-      "output_tokens": 66,
+      "output_score": 0.5402169846614291,
+      "output_sha256": "7d9804d8194b48e863d030d549668791b435846eb9d9a41d54a584fc1236b554",
+      "output_tokens": 67,
       "sample_id": "cycle8-1200000-27-structured_instructional-watermarked",
       "source_score": 0.5974747474747475,
       "source_tokens": 64,
@@ -2047,20 +2294,20 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 4,
+      "changed_characters": 3,
       "changed_words": 3,
       "changes": [
-        {
-          "end": 47,
-          "output": "b\u0435\u0435n",
-          "source": "been",
-          "start": 43
-        },
         {
           "end": 133,
           "output": "\u0430s",
           "source": "as",
           "start": 131
+        },
+        {
+          "end": 170,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 168
         },
         {
           "end": 226,
@@ -2082,9 +2329,9 @@
       "folded_score": 0.6174242424242424,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5383522727272727,
-      "output_sha256": "1e665c449764698d2198b085b40ffbbe7aadb24083fd2c840c9a7d11593d4593",
-      "output_tokens": 70,
+      "output_score": 0.5504235907461713,
+      "output_sha256": "174e53375297e48111fe44dea4e47519f4b208f4c15cb2248ed2f3e2c9ee7746",
+      "output_tokens": 68,
       "sample_id": "cycle8-1200000-28-general_explanatory-watermarked",
       "source_score": 0.6174242424242424,
       "source_tokens": 64,
@@ -2118,26 +2365,26 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 4,
+      "changed_characters": 3,
       "changed_words": 3,
       "changes": [
         {
-          "end": 38,
-          "output": "d\u043e\u0435s",
-          "source": "does",
-          "start": 34
-        },
-        {
-          "end": 180,
+          "end": 15,
           "output": "\u0430",
           "source": "a",
-          "start": 179
+          "start": 14
         },
         {
-          "end": 239,
-          "output": "t\u0435st",
-          "source": "test",
-          "start": 235
+          "end": 167,
+          "output": "b\u0435",
+          "source": "be",
+          "start": 165
+        },
+        {
+          "end": 266,
+          "output": "tw\u043e",
+          "source": "two",
+          "start": 263
         }
       ],
       "dense_bitmap_equal": true,
@@ -2153,9 +2400,9 @@
       "folded_score": 0.612352336928608,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5504285277012549,
-      "output_sha256": "83773908021a6b2fd5d7476b6b456cb92b86e553af7cceb1c5ec57583a556612",
-      "output_tokens": 70,
+      "output_score": 0.5428478331704137,
+      "output_sha256": "ff4088ae2c91bbac6174c95dd43b0ffc32d92afe6e098ed9d92c58e3eb85838c",
+      "output_tokens": 67,
       "sample_id": "cycle8-1200000-29-technical_explanation-watermarked",
       "source_score": 0.612352336928608,
       "source_tokens": 64,
@@ -2189,7 +2436,7 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 5,
+      "changed_characters": 4,
       "changed_words": 4,
       "changes": [
         {
@@ -2199,16 +2446,16 @@
           "start": 37
         },
         {
-          "end": 61,
-          "output": "und\u0435rst\u0430nd",
-          "source": "understand",
-          "start": 51
-        },
-        {
           "end": 74,
           "output": "\u0430",
           "source": "a",
           "start": 73
+        },
+        {
+          "end": 146,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 143
         },
         {
           "end": 225,
@@ -2230,9 +2477,9 @@
       "folded_score": 0.6573653198653199,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5327168746286394,
-      "output_sha256": "cc74d0fbf6b4a540d28cd9314a1374d96bc97286d5dcde897235a694de23049d",
-      "output_tokens": 72,
+      "output_score": 0.5426925505050505,
+      "output_sha256": "5962a807970a6712ccea230d0e15486a38af95b5dada45c37d2ccaff6d16165b",
+      "output_tokens": 68,
       "sample_id": "cycle8-1200000-30-conversational_prose-watermarked",
       "source_score": 0.6573653198653199,
       "source_tokens": 64,
@@ -2240,9 +2487,16 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 0,
-      "changed_words": 0,
-      "changes": [],
+      "changed_characters": 1,
+      "changed_words": 1,
+      "changes": [
+        {
+          "end": 176,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 174
+        }
+      ],
       "dense_bitmap_equal": true,
       "dense_changed_characters": 81,
       "dense_changed_words": 37,
@@ -2256,9 +2510,9 @@
       "folded_score": 0.5537878787878787,
       "folded_tokens": 64,
       "label": "unwatermarked",
-      "output_score": 0.5537878787878787,
-      "output_sha256": "f19b28e0b4f56a7e500700d9ad84891bf69c94c5efaa66ffdc242216a0b51a22",
-      "output_tokens": 64,
+      "output_score": 0.5365932047750229,
+      "output_sha256": "e8f1d826461d7c379c0236d377be012ca1b0ea480dc3287eab0b0ea90b749b74",
+      "output_tokens": 65,
       "sample_id": "cycle8-1200000-31-structured_instructional-unwatermarked",
       "source_score": 0.5537878787878787,
       "source_tokens": 64,
@@ -2266,26 +2520,50 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 12,
-      "changed_words": 3,
+      "changed_characters": 7,
+      "changed_words": 7,
       "changes": [
         {
-          "end": 15,
-          "output": "\u0422h\u0435",
-          "source": "The",
-          "start": 12
+          "end": 65,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 62
         },
         {
-          "end": 58,
-          "output": "r\u0435\u0440\u0435\u0430t\u0435d",
-          "source": "repeated",
-          "start": 50
+          "end": 183,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 180
         },
         {
-          "end": 113,
-          "output": "\u0435\u0445\u0430m\u0440l\u0435",
-          "source": "example",
-          "start": 106
+          "end": 210,
+          "output": "\u0430",
+          "source": "a",
+          "start": 209
+        },
+        {
+          "end": 257,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 254
+        },
+        {
+          "end": 275,
+          "output": "b\u0435",
+          "source": "be",
+          "start": 273
+        },
+        {
+          "end": 283,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 281
+        },
+        {
+          "end": 297,
+          "output": "\u0430",
+          "source": "a",
+          "start": 296
         }
       ],
       "dense_bitmap_equal": true,
@@ -2301,9 +2579,9 @@
       "folded_score": 0.6554292929292929,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5524151774151773,
-      "output_sha256": "1d55ee60e3ec12356abbdd16866ca9225ce6ce6d85c956f801a63a902c0ac9d2",
-      "output_tokens": 82,
+      "output_score": 0.5466229458766771,
+      "output_sha256": "6a3a9a77196c5c0b357217cdd4df5efa766c63ce54e430677d441c7ce664d88b",
+      "output_tokens": 71,
       "sample_id": "cycle8-1200000-31-structured_instructional-watermarked",
       "source_score": 0.6554292929292929,
       "source_tokens": 64,
@@ -2337,14 +2615,20 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 5,
-      "changed_words": 1,
+      "changed_characters": 2,
+      "changed_words": 2,
       "changes": [
         {
-          "end": 205,
-          "output": "\u0435\u0445\u0430m\u0440l\u0435",
-          "source": "example",
-          "start": 198
+          "end": 77,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 74
+        },
+        {
+          "end": 210,
+          "output": "fr\u043em",
+          "source": "from",
+          "start": 206
         }
       ],
       "dense_bitmap_equal": true,
@@ -2360,9 +2644,9 @@
       "folded_score": 0.5858164983164983,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5498366013071895,
-      "output_sha256": "801fd98b206620f77cabc9bd6b633b8423484ec4d05a84f1f3ff717846ea30f4",
-      "output_tokens": 72,
+      "output_score": 0.5486211319544653,
+      "output_sha256": "cc697b05a4a429f403165b0c6fe16d4952517b5e639aea629ae7c71d0bc5704b",
+      "output_tokens": 67,
       "sample_id": "cycle8-1200000-32-general_explanatory-watermarked",
       "source_score": 0.5858164983164983,
       "source_tokens": 64,
@@ -2396,15 +2680,9 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 8,
-      "changed_words": 3,
+      "changed_characters": 4,
+      "changed_words": 4,
       "changes": [
-        {
-          "end": 45,
-          "output": "\u0420I\u0421",
-          "source": "PIC",
-          "start": 42
-        },
         {
           "end": 68,
           "output": "\u0440df",
@@ -2412,10 +2690,22 @@
           "start": 65
         },
         {
-          "end": 162,
-          "output": "\u041c\u0415\u0422\u041d\u041eDS",
-          "source": "METHODS",
-          "start": 155
+          "end": 89,
+          "output": "\u041d",
+          "source": "H",
+          "start": 88
+        },
+        {
+          "end": 170,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 167
+        },
+        {
+          "end": 207,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 204
         }
       ],
       "dense_bitmap_equal": true,
@@ -2431,9 +2721,9 @@
       "folded_score": 0.6323232323232323,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5551058530510585,
-      "output_sha256": "772932d2e670c91e292bb421ea1a24951d5a403c82fa1e33f745572549bbc17a",
-      "output_tokens": 77,
+      "output_score": 0.5508996212121212,
+      "output_sha256": "65b9d2b80cd447656a6baacbe43ec886d02142cc6bf5b7c0b269f9ddece3bd8a",
+      "output_tokens": 68,
       "sample_id": "cycle8-1200000-33-technical_explanation-watermarked",
       "source_score": 0.6323232323232323,
       "source_tokens": 64,
@@ -2467,20 +2757,44 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 5,
-      "changed_words": 2,
+      "changed_characters": 6,
+      "changed_words": 6,
       "changes": [
         {
-          "end": 19,
-          "output": "\u0441\u0430su\u0430l",
-          "source": "casual",
-          "start": 13
+          "end": 4,
+          "output": "Us\u0435",
+          "source": "Use",
+          "start": 1
         },
         {
-          "end": 167,
-          "output": "\u0430bl\u0435",
-          "source": "able",
-          "start": 163
+          "end": 36,
+          "output": "us\u0435",
+          "source": "use",
+          "start": 33
+        },
+        {
+          "end": 49,
+          "output": "\u0430",
+          "source": "a",
+          "start": 48
+        },
+        {
+          "end": 125,
+          "output": "u\u0440",
+          "source": "up",
+          "start": 123
+        },
+        {
+          "end": 128,
+          "output": "\u043en",
+          "source": "on",
+          "start": 126
+        },
+        {
+          "end": 227,
+          "output": "us\u0435",
+          "source": "use",
+          "start": 224
         }
       ],
       "dense_bitmap_equal": true,
@@ -2496,9 +2810,9 @@
       "folded_score": 0.6257752968279283,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5443667443667444,
-      "output_sha256": "95233d441e9c8d622fcef47de28f378a8d5ba643fae6d139ff790717b4541eb3",
-      "output_tokens": 72,
+      "output_score": 0.5432012432012432,
+      "output_sha256": "78ae99c3b97f6d293073baa890f12b100f2fea251fabcd41f495f87b17fe52e4",
+      "output_tokens": 71,
       "sample_id": "cycle8-1200000-34-conversational_prose-watermarked",
       "source_score": 0.6257752968279283,
       "source_tokens": 64,
@@ -2532,20 +2846,32 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 8,
-      "changed_words": 2,
+      "changed_characters": 4,
+      "changed_words": 4,
       "changes": [
         {
-          "end": 40,
-          "output": "s\u0435\u0441\u043end",
-          "source": "second",
-          "start": 34
+          "end": 33,
+          "output": "\u0430",
+          "source": "a",
+          "start": 32
         },
         {
-          "end": 63,
-          "output": "\u0435\u0445\u0430m\u0440l\u0435",
-          "source": "example",
-          "start": 56
+          "end": 70,
+          "output": "w\u0435'll",
+          "source": "we'll",
+          "start": 65
+        },
+        {
+          "end": 147,
+          "output": "\u0430",
+          "source": "a",
+          "start": 146
+        },
+        {
+          "end": 201,
+          "output": "tw\u043e",
+          "source": "two",
+          "start": 198
         }
       ],
       "dense_bitmap_equal": true,
@@ -2561,9 +2887,9 @@
       "folded_score": 0.6479076479076479,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5558155080213903,
-      "output_sha256": "08fa1d79f7299394f4efca0d7161509346b1ae47e17adbcac58fe99c2cc88f33",
-      "output_tokens": 76,
+      "output_score": 0.5388652146464646,
+      "output_sha256": "fc2f57aceef75d6e5cf03900f4c39d5ef22058346ec092224b24684b6fe305f4",
+      "output_tokens": 68,
       "sample_id": "cycle8-1200000-35-structured_instructional-watermarked",
       "source_score": 0.6479076479076479,
       "source_tokens": 64,
@@ -2597,7 +2923,7 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 6,
+      "changed_characters": 3,
       "changed_words": 3,
       "changes": [
         {
@@ -2607,16 +2933,16 @@
           "start": 88
         },
         {
-          "end": 194,
-          "output": "\u0440\u0435rs\u043en",
-          "source": "person",
-          "start": 188
+          "end": 178,
+          "output": "sur\u0435",
+          "source": "sure",
+          "start": 174
         },
         {
-          "end": 235,
-          "output": "\u0430b\u043eut",
-          "source": "about",
-          "start": 230
+          "end": 253,
+          "output": "\u0430",
+          "source": "a",
+          "start": 252
         }
       ],
       "dense_bitmap_equal": true,
@@ -2632,9 +2958,9 @@
       "folded_score": 0.6238636363636363,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5427849927849928,
-      "output_sha256": "cbd8fb42dd45a4a2ef24b09cbfa11e1aad7a7635885f378431289cf13225f420",
-      "output_tokens": 74,
+      "output_score": 0.5519881353214686,
+      "output_sha256": "bcecf994b5a94ba5b7c631306b87128b1fbe4f03768b1c216291d3767a6c08f5",
+      "output_tokens": 67,
       "sample_id": "cycle8-1200000-36-general_explanatory-watermarked",
       "source_score": 0.6238636363636363,
       "source_tokens": 64,
@@ -2669,25 +2995,37 @@
     {
       "bitmap_equal": true,
       "changed_characters": 5,
-      "changed_words": 3,
+      "changed_words": 5,
       "changes": [
         {
-          "end": 10,
-          "output": "\u0430n",
-          "source": "an",
-          "start": 8
+          "end": 48,
+          "output": "\u0430",
+          "source": "a",
+          "start": 47
         },
         {
-          "end": 46,
-          "output": "\u0440\u0435rf\u043erms",
-          "source": "performs",
-          "start": 38
+          "end": 80,
+          "output": "Us\u0435",
+          "source": "Use",
+          "start": 77
         },
         {
-          "end": 114,
-          "output": "\u0430nd",
-          "source": "and",
-          "start": 111
+          "end": 82,
+          "output": "\u0430",
+          "source": "a",
+          "start": 81
+        },
+        {
+          "end": 116,
+          "output": "\u0430",
+          "source": "a",
+          "start": 115
+        },
+        {
+          "end": 334,
+          "output": "\u0430",
+          "source": "a",
+          "start": 333
         }
       ],
       "dense_bitmap_equal": true,
@@ -2703,9 +3041,9 @@
       "folded_score": 0.6483462071697366,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5550173869846,
-      "output_sha256": "eb76e1a4a93136d353f7aac63f65218b90f2658684f077a6c8ae84618a65933b",
-      "output_tokens": 74,
+      "output_score": 0.5403581267217631,
+      "output_sha256": "fe70509c1d9a51a3fbff882f6325197029573c99542238c05da7c22df1ffbb47",
+      "output_tokens": 69,
       "sample_id": "cycle8-1200000-37-technical_explanation-watermarked",
       "source_score": 0.6483462071697366,
       "source_tokens": 64,
@@ -2739,26 +3077,32 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 5,
-      "changed_words": 3,
+      "changed_characters": 4,
+      "changed_words": 4,
       "changes": [
         {
-          "end": 21,
-          "output": "th\u0430t",
-          "source": "that",
-          "start": 17
+          "end": 41,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 38
         },
         {
-          "end": 37,
-          "output": "\u043ef",
-          "source": "of",
-          "start": 35
+          "end": 101,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 98
         },
         {
-          "end": 176,
-          "output": "\u043en\u0441\u0435",
-          "source": "once",
-          "start": 172
+          "end": 129,
+          "output": "\u0430",
+          "source": "a",
+          "start": 128
+        },
+        {
+          "end": 195,
+          "output": "\u0430",
+          "source": "a",
+          "start": 194
         }
       ],
       "dense_bitmap_equal": true,
@@ -2774,9 +3118,9 @@
       "folded_score": 0.6312289562289561,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5496137849079025,
-      "output_sha256": "c4f75657fd3231ce029f159eda3ca6d9020137a71185ca8b9914ba888cc8080e",
-      "output_tokens": 72,
+      "output_score": 0.5418871252204585,
+      "output_sha256": "65378ebc8857c2f96f4bf1ced76f5aa9792288cc52586d4c9617a53d69fd3343",
+      "output_tokens": 68,
       "sample_id": "cycle8-1200000-38-conversational_prose-watermarked",
       "source_score": 0.6312289562289561,
       "source_tokens": 64,
@@ -2810,14 +3154,20 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 3,
-      "changed_words": 3,
+      "changed_characters": 4,
+      "changed_words": 4,
       "changes": [
         {
-          "end": 57,
-          "output": "\u043ef",
-          "source": "of",
-          "start": 55
+          "end": 16,
+          "output": "\u0430",
+          "source": "a",
+          "start": 15
+        },
+        {
+          "end": 42,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 39
         },
         {
           "end": 93,
@@ -2845,8 +3195,8 @@
       "folded_score": 0.6369107744107744,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5553188131313131,
-      "output_sha256": "3464eb6acba75b2b73d03fdf6ff10c73eec4da339cac596133c9440fac0a1593",
+      "output_score": 0.5412720959595959,
+      "output_sha256": "d99823a4a7c136dc7ac86e44fe75e78ac164c1c5584cbd133be7b327d08dee9a",
       "output_tokens": 68,
       "sample_id": "cycle8-1200000-39-structured_instructional-watermarked",
       "source_score": 0.6369107744107744,
@@ -2881,32 +3231,68 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 6,
-      "changed_words": 4,
+      "changed_characters": 10,
+      "changed_words": 10,
       "changes": [
         {
-          "end": 93,
-          "output": "l\u043eng",
-          "source": "long",
-          "start": 89
+          "end": 4,
+          "output": "Us\u0435",
+          "source": "Use",
+          "start": 1
         },
         {
-          "end": 130,
-          "output": "\u0430n",
-          "source": "an",
-          "start": 128
+          "end": 6,
+          "output": "\u0430",
+          "source": "a",
+          "start": 5
         },
         {
-          "end": 162,
-          "output": "g\u043e\u043ed",
-          "source": "good",
-          "start": 158
+          "end": 78,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 76
         },
         {
-          "end": 185,
-          "output": "f\u043erg\u0435t",
-          "source": "forget",
-          "start": 179
+          "end": 88,
+          "output": "\u0430",
+          "source": "a",
+          "start": 87
+        },
+        {
+          "end": 150,
+          "output": "b\u0435",
+          "source": "be",
+          "start": 148
+        },
+        {
+          "end": 188,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 186
+        },
+        {
+          "end": 196,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 193
+        },
+        {
+          "end": 215,
+          "output": "u\u0440",
+          "source": "up",
+          "start": 213
+        },
+        {
+          "end": 231,
+          "output": "Us\u0435",
+          "source": "Use",
+          "start": 228
+        },
+        {
+          "end": 261,
+          "output": "us\u0435",
+          "source": "use",
+          "start": 258
         }
       ],
       "dense_bitmap_equal": true,
@@ -2922,9 +3308,9 @@
       "folded_score": 0.6810185185185185,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5527457675344999,
-      "output_sha256": "f7360650b994ca90916cd969b544115225af393252b50058a0e13faa604c4a65",
-      "output_tokens": 75,
+      "output_score": 0.5510822510822511,
+      "output_sha256": "a21f9071343bd89f3bfc91919610f1a4fa0d592546a0a91a1b375c451532bca9",
+      "output_tokens": 74,
       "sample_id": "cycle8-1200000-40-general_explanatory-watermarked",
       "source_score": 0.6810185185185185,
       "source_tokens": 64,
@@ -2958,32 +3344,44 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 14,
-      "changed_words": 4,
+      "changed_characters": 6,
+      "changed_words": 6,
       "changes": [
         {
-          "end": 60,
-          "output": "\u0435\u0445\u0430m\u0440l\u0435",
-          "source": "example",
-          "start": 53
+          "end": 18,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 16
         },
         {
-          "end": 122,
-          "output": "\u0441h\u0435\u0441k\u0435r",
-          "source": "checker",
-          "start": 115
+          "end": 75,
+          "output": "\u0430",
+          "source": "a",
+          "start": 74
         },
         {
-          "end": 131,
-          "output": "\u0441h\u0435\u0441k",
-          "source": "check",
-          "start": 126
+          "end": 112,
+          "output": "us\u0435",
+          "source": "use",
+          "start": 109
         },
         {
-          "end": 218,
-          "output": "v\u0430lu\u0435",
-          "source": "value",
-          "start": 213
+          "end": 114,
+          "output": "\u0430",
+          "source": "a",
+          "start": 113
+        },
+        {
+          "end": 135,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 132
+        },
+        {
+          "end": 149,
+          "output": "d\u0435f",
+          "source": "def",
+          "start": 146
         }
       ],
       "dense_bitmap_equal": true,
@@ -2999,9 +3397,9 @@
       "folded_score": 0.656700937950938,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5423905723905723,
-      "output_sha256": "81191e251295ac3b2b2af176130acf74068e1987c85fc597f8fd5648f1fb88c7",
-      "output_tokens": 86,
+      "output_score": 0.5519881353214686,
+      "output_sha256": "4031dcca8ceb6b618e96c2f8fba9ee56c5ba6a1c2524c59d86f2388589c919f3",
+      "output_tokens": 71,
       "sample_id": "cycle8-1200000-41-technical_explanation-watermarked",
       "source_score": 0.656700937950938,
       "source_tokens": 64,
@@ -3035,26 +3433,44 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 8,
-      "changed_words": 3,
+      "changed_characters": 6,
+      "changed_words": 6,
       "changes": [
         {
-          "end": 28,
-          "output": "und\u0435rst\u0430nd",
-          "source": "understand",
-          "start": 18
+          "end": 6,
+          "output": "\u0430",
+          "source": "a",
+          "start": 5
         },
         {
-          "end": 68,
-          "output": "s\u0435nt\u0435n\u0441\u0435s",
-          "source": "sentences",
-          "start": 59
+          "end": 58,
+          "output": "us\u0435",
+          "source": "use",
+          "start": 55
         },
         {
-          "end": 106,
-          "output": "und\u0435rst\u0430nd",
-          "source": "understand",
-          "start": 96
+          "end": 134,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 132
+        },
+        {
+          "end": 190,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 188
+        },
+        {
+          "end": 218,
+          "output": "\u0430nd",
+          "source": "and",
+          "start": 215
+        },
+        {
+          "end": 248,
+          "output": "\u0430",
+          "source": "a",
+          "start": 247
         }
       ],
       "dense_bitmap_equal": true,
@@ -3070,9 +3486,9 @@
       "folded_score": 0.645266221537408,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5416315937149271,
-      "output_sha256": "a3506b4a4e7488d92e81a17aa4eeeeb13d48300660124427f53b35a0fbffe178",
-      "output_tokens": 81,
+      "output_score": 0.5426997245179064,
+      "output_sha256": "b65e62eae3dc7a0e807e5278bcfeb39ad174c17414dae3e65ab9f8e7eed5644b",
+      "output_tokens": 71,
       "sample_id": "cycle8-1200000-42-conversational_prose-watermarked",
       "source_score": 0.645266221537408,
       "source_tokens": 64,
@@ -3106,26 +3522,38 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 7,
-      "changed_words": 3,
+      "changed_characters": 5,
+      "changed_words": 5,
       "changes": [
         {
-          "end": 123,
-          "output": "Us\u0435",
-          "source": "Use",
-          "start": 120
+          "end": 6,
+          "output": "\u0430",
+          "source": "a",
+          "start": 5
         },
         {
-          "end": 146,
-          "output": "\u0430nd",
-          "source": "and",
-          "start": 143
+          "end": 188,
+          "output": "\u0430",
+          "source": "a",
+          "start": 187
         },
         {
-          "end": 280,
-          "output": "\u0440\u0430ss\u0440hr\u0430s\u0435",
-          "source": "passphrase",
-          "start": 270
+          "end": 224,
+          "output": "\u0430",
+          "source": "a",
+          "start": 223
+        },
+        {
+          "end": 262,
+          "output": "\u0430",
+          "source": "a",
+          "start": 261
+        },
+        {
+          "end": 292,
+          "output": "\u0430",
+          "source": "a",
+          "start": 291
         }
       ],
       "dense_bitmap_equal": true,
@@ -3141,9 +3569,9 @@
       "folded_score": 0.6237878787878788,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.543885827976737,
-      "output_sha256": "00c3bcf045d98713183d591058c9fd3fd9774d8e26a2905a5b2f62bd47120180",
-      "output_tokens": 74,
+      "output_score": 0.5462817833507488,
+      "output_sha256": "32df26cad7235c2fef255e653ff2cff46441fe46d3c637ce5ad329369cc69ab7",
+      "output_tokens": 69,
       "sample_id": "cycle8-1200000-43-structured_instructional-watermarked",
       "source_score": 0.6237878787878788,
       "source_tokens": 64,
@@ -3177,20 +3605,26 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 7,
-      "changed_words": 3,
+      "changed_characters": 4,
+      "changed_words": 4,
       "changes": [
         {
-          "end": 28,
-          "output": "\u0441\u0430s\u0435",
-          "source": "case",
-          "start": 24
+          "end": 46,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 43
         },
         {
-          "end": 36,
-          "output": "\u0441\u0430s\u0435",
-          "source": "case",
-          "start": 32
+          "end": 76,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 74
+        },
+        {
+          "end": 97,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 94
         },
         {
           "end": 145,
@@ -3212,9 +3646,9 @@
       "folded_score": 0.6486952861952862,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5386325946027438,
-      "output_sha256": "d1807902068182075c791f88fde91aa2ddfe67da20a2a22740c222526d47cbf1",
-      "output_tokens": 73,
+      "output_score": 0.5516493055555556,
+      "output_sha256": "a87ab80de591753f6855058906e491c4e21f574d6b6043d0d7818ba124da8e31",
+      "output_tokens": 68,
       "sample_id": "cycle8-1200000-44-general_explanatory-watermarked",
       "source_score": 0.6486952861952862,
       "source_tokens": 64,
@@ -3248,20 +3682,26 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 8,
-      "changed_words": 4,
+      "changed_characters": 5,
+      "changed_words": 5,
       "changes": [
         {
-          "end": 152,
-          "output": "\u043ef",
-          "source": "of",
-          "start": 150
+          "end": 42,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 39
         },
         {
-          "end": 202,
-          "output": "\u0430nd",
-          "source": "and",
-          "start": 199
+          "end": 156,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 153
+        },
+        {
+          "end": 194,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 191
         },
         {
           "end": 253,
@@ -3270,10 +3710,10 @@
           "start": 252
         },
         {
-          "end": 270,
-          "output": "\u0435\u0445\u0430m\u0440l\u0435",
-          "source": "example",
-          "start": 263
+          "end": 312,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 309
         }
       ],
       "dense_bitmap_equal": true,
@@ -3289,9 +3729,9 @@
       "folded_score": 0.6813346228239845,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5446127946127945,
-      "output_sha256": "b679e837cd4b635159ec0d14d9d8765ced012c6edd36f0362f11551cb489ca5d",
-      "output_tokens": 77,
+      "output_score": 0.5305785123966942,
+      "output_sha256": "b61970dd9cf03073e2eb6ca4cdfaacc0b7b32c9c0e9d7eeae1be5cdcada6f5e0",
+      "output_tokens": 69,
       "sample_id": "cycle8-1200000-45-technical_explanation-watermarked",
       "source_score": 0.6813346228239845,
       "source_tokens": 64,
@@ -3335,22 +3775,22 @@
           "start": 51
         },
         {
+          "end": 86,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 83
+        },
+        {
           "end": 127,
           "output": "f\u043er",
           "source": "for",
           "start": 124
         },
         {
-          "end": 175,
-          "output": "\u0430",
-          "source": "a",
-          "start": 174
-        },
-        {
-          "end": 189,
-          "output": "th\u0430t",
-          "source": "that",
-          "start": 185
+          "end": 244,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 242
         }
       ],
       "dense_bitmap_equal": true,
@@ -3366,9 +3806,9 @@
       "folded_score": 0.639819245082403,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5492624659291325,
-      "output_sha256": "32e5891249d80f548e62259ce0c600634555c77ad445563b35b41e993a132aef",
-      "output_tokens": 70,
+      "output_score": 0.5451694362984686,
+      "output_sha256": "ecf6cabdbdec0bf6eeab023a9b03ac20cfa3ea3c65b6ade89280e105be87961d",
+      "output_tokens": 69,
       "sample_id": "cycle8-1200000-46-conversational_prose-watermarked",
       "source_score": 0.639819245082403,
       "source_tokens": 64,
@@ -3402,26 +3842,26 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 5,
+      "changed_characters": 3,
       "changed_words": 3,
       "changes": [
         {
-          "end": 38,
-          "output": "st\u0435\u0440",
-          "source": "step",
-          "start": 34
+          "end": 26,
+          "output": "\u0430",
+          "source": "a",
+          "start": 25
         },
         {
-          "end": 99,
-          "output": "\u043en\u0435",
-          "source": "one",
-          "start": 96
+          "end": 74,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 71
         },
         {
-          "end": 125,
-          "output": "\u0430nd",
-          "source": "and",
-          "start": 122
+          "end": 245,
+          "output": "tw\u043e",
+          "source": "two",
+          "start": 242
         }
       ],
       "dense_bitmap_equal": true,
@@ -3437,9 +3877,9 @@
       "folded_score": 0.6160353535353535,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5336197798884366,
-      "output_sha256": "e6b2b65726af055444078838a2681d2df38aa054b98ac54a7be599bf73940a84",
-      "output_tokens": 71,
+      "output_score": 0.5503848003848003,
+      "output_sha256": "4a87af814e0a90eca9e9bad0388b3f6d526d0458066d66968784b4456c6d215d",
+      "output_tokens": 67,
       "sample_id": "cycle8-1200000-47-structured_instructional-watermarked",
       "source_score": 0.6160353535353535,
       "source_tokens": 64,
@@ -3473,20 +3913,32 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 6,
-      "changed_words": 2,
+      "changed_characters": 4,
+      "changed_words": 4,
       "changes": [
         {
-          "end": 114,
-          "output": "n\u043et",
-          "source": "not",
-          "start": 111
+          "end": 4,
+          "output": "D\u043e",
+          "source": "Do",
+          "start": 2
         },
         {
-          "end": 175,
-          "output": "\u0441\u043em\u0440l\u0435t\u0435",
-          "source": "complete",
-          "start": 167
+          "end": 15,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 13
+        },
+        {
+          "end": 72,
+          "output": "\u0430",
+          "source": "a",
+          "start": 71
+        },
+        {
+          "end": 166,
+          "output": "\u0430",
+          "source": "a",
+          "start": 165
         }
       ],
       "dense_bitmap_equal": true,
@@ -3502,9 +3954,9 @@
       "folded_score": 0.6126519431604177,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5427463036158688,
-      "output_sha256": "e408f080f9d586cf06c5f9cf2b24af48b2a02a9b581fe818de656d8c58c189d8",
-      "output_tokens": 74,
+      "output_score": 0.5510261343594677,
+      "output_sha256": "c7204472424a75931f7042bcb83b40bdbb2fc4fc0150e2feeee9b66c323314b9",
+      "output_tokens": 68,
       "sample_id": "cycle8-1200000-48-general_explanatory-watermarked",
       "source_score": 0.6126519431604177,
       "source_tokens": 64,
@@ -3539,7 +3991,7 @@
     {
       "bitmap_equal": true,
       "changed_characters": 4,
-      "changed_words": 3,
+      "changed_words": 4,
       "changes": [
         {
           "end": 5,
@@ -3548,16 +4000,22 @@
           "start": 2
         },
         {
-          "end": 70,
-          "output": "N\u043en\u0435",
-          "source": "None",
-          "start": 66
+          "end": 108,
+          "output": "r\u0435turn",
+          "source": "return",
+          "start": 102
         },
         {
-          "end": 214,
-          "output": "\u043ef",
-          "source": "of",
-          "start": 212
+          "end": 199,
+          "output": "s\u0435nd",
+          "source": "send",
+          "start": 195
+        },
+        {
+          "end": 203,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 200
         }
       ],
       "dense_bitmap_equal": true,
@@ -3573,8 +4031,8 @@
       "folded_score": 0.6503632819422294,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5566998106060606,
-      "output_sha256": "08fb8d066bd2fe91c2a823a5a502b3b1c003e64889a4e83aae941ba0ccc5e3ee",
+      "output_score": 0.5426136363636364,
+      "output_sha256": "b1f8064bef61916d704fa28cca83c4bf43dc5e0af936d9465046d729831e6bd5",
       "output_tokens": 71,
       "sample_id": "cycle8-1200000-49-technical_explanation-watermarked",
       "source_score": 0.6503632819422294,
@@ -3609,9 +4067,21 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 5,
-      "changed_words": 3,
+      "changed_characters": 4,
+      "changed_words": 4,
       "changes": [
+        {
+          "end": 15,
+          "output": "u\u0440",
+          "source": "up",
+          "start": 13
+        },
+        {
+          "end": 41,
+          "output": "d\u043e",
+          "source": "do",
+          "start": 39
+        },
         {
           "end": 127,
           "output": "d\u043en't",
@@ -3619,16 +4089,10 @@
           "start": 122
         },
         {
-          "end": 193,
-          "output": "m\u043er\u0435",
-          "source": "more",
-          "start": 189
-        },
-        {
-          "end": 219,
-          "output": "\u043eth\u0435rs",
-          "source": "others",
-          "start": 213
+          "end": 212,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 209
         }
       ],
       "dense_bitmap_equal": true,
@@ -3644,9 +4108,9 @@
       "folded_score": 0.6190235690235689,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.54047723612941,
-      "output_sha256": "fb8428788a6e3951229acf767f709e87269f42a793558a86f5cdc209d9438853",
-      "output_tokens": 73,
+      "output_score": 0.5479797979797979,
+      "output_sha256": "2d47d2ed1c22b87fc39d7729acecc822dcbfbd74088988a6802ffd25920936e3",
+      "output_tokens": 69,
       "sample_id": "cycle8-1200000-50-conversational_prose-watermarked",
       "source_score": 0.6190235690235689,
       "source_tokens": 64,
@@ -3680,32 +4144,44 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 7,
-      "changed_words": 4,
+      "changed_characters": 6,
+      "changed_words": 6,
       "changes": [
         {
-          "end": 25,
-          "output": "wh\u0435n",
-          "source": "when",
-          "start": 21
+          "end": 36,
+          "output": "\u0430",
+          "source": "a",
+          "start": 35
         },
         {
-          "end": 44,
-          "output": "\u0440r\u043ebl\u0435m",
-          "source": "problem",
-          "start": 37
+          "end": 57,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 55
+        },
+        {
+          "end": 67,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 64
+        },
+        {
+          "end": 122,
+          "output": "D\u043e",
+          "source": "Do",
+          "start": 120
+        },
+        {
+          "end": 145,
+          "output": "Us\u0435",
+          "source": "Use",
+          "start": 142
         },
         {
           "end": 171,
           "output": "t\u043e",
           "source": "to",
           "start": 169
-        },
-        {
-          "end": 240,
-          "output": "\u0422h\u0435",
-          "source": "The",
-          "start": 237
         }
       ],
       "dense_bitmap_equal": true,
@@ -3721,9 +4197,9 @@
       "folded_score": 0.6493686868686869,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.536300505050505,
-      "output_sha256": "4745aa81a45f02eabdc12e944f4f199fba491a34e92be5b82bf458cabe92bcd4",
-      "output_tokens": 76,
+      "output_score": 0.5393327211509029,
+      "output_sha256": "bab33542b6201522547903d6d0dbaba210eb193b3ba7510833a6a259c974bfda",
+      "output_tokens": 70,
       "sample_id": "cycle8-1200000-51-structured_instructional-watermarked",
       "source_score": 0.6493686868686869,
       "source_tokens": 64,
@@ -3731,14 +4207,14 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 3,
+      "changed_characters": 1,
       "changed_words": 1,
       "changes": [
         {
-          "end": 36,
-          "output": "\u0441l\u0435\u0430r",
-          "source": "clear",
-          "start": 31
+          "end": 126,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 124
         }
       ],
       "dense_bitmap_equal": true,
@@ -3754,9 +4230,9 @@
       "folded_score": 0.5581275720164609,
       "folded_tokens": 64,
       "label": "unwatermarked",
-      "output_score": 0.5329138846087998,
-      "output_sha256": "3edc7fee53ddcd4d51b94a0c3d4dd22a25d1f5ac336ac2918b968402ef08c618",
-      "output_tokens": 69,
+      "output_score": 0.537465564738292,
+      "output_sha256": "2fe583d2ab4bac26c291cb59fec275e6f63f2850060e9e62490aba3cbd31808b",
+      "output_tokens": 65,
       "sample_id": "cycle8-1200000-52-general_explanatory-unwatermarked",
       "source_score": 0.5581275720164609,
       "source_tokens": 64,
@@ -3764,20 +4240,44 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 7,
-      "changed_words": 2,
+      "changed_characters": 6,
+      "changed_words": 6,
       "changes": [
         {
-          "end": 226,
-          "output": "\u0440\u0430r\u0430gr\u0430\u0440h",
-          "source": "paragraph",
-          "start": 217
+          "end": 14,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 12
         },
         {
-          "end": 248,
-          "output": "r\u0435\u0430d",
-          "source": "read",
-          "start": 244
+          "end": 77,
+          "output": "\u0430",
+          "source": "a",
+          "start": 76
+        },
+        {
+          "end": 117,
+          "output": "fr\u043em",
+          "source": "from",
+          "start": 113
+        },
+        {
+          "end": 121,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 118
+        },
+        {
+          "end": 138,
+          "output": "\u0430",
+          "source": "a",
+          "start": 137
+        },
+        {
+          "end": 243,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 241
         }
       ],
       "dense_bitmap_equal": true,
@@ -3793,9 +4293,9 @@
       "folded_score": 0.6454640747093577,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5569712274257729,
-      "output_sha256": "9cf26e756086ef34dd864a9b8f82f9c9b7fc0a0a4df5e9ba7e822aff1e16144f",
-      "output_tokens": 75,
+      "output_score": 0.5449334616001283,
+      "output_sha256": "4918ca8501d56f7b194aa170424bab8d970a7df9d834694e000aff63b2779d61",
+      "output_tokens": 71,
       "sample_id": "cycle8-1200000-52-general_explanatory-watermarked",
       "source_score": 0.6454640747093577,
       "source_tokens": 64,
@@ -3829,26 +4329,20 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 4,
-      "changed_words": 4,
+      "changed_characters": 3,
+      "changed_words": 3,
       "changes": [
-        {
-          "end": 35,
-          "output": "\u043ef",
-          "source": "of",
-          "start": 33
-        },
-        {
-          "end": 39,
-          "output": "th\u0435",
-          "source": "the",
-          "start": 36
-        },
         {
           "end": 61,
           "output": "\u0430",
           "source": "a",
           "start": 60
+        },
+        {
+          "end": 136,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 134
         },
         {
           "end": 263,
@@ -3870,9 +4364,9 @@
       "folded_score": 0.6191414141414141,
       "folded_tokens": 63,
       "label": "watermarked",
-      "output_score": 0.5347543228899161,
-      "output_sha256": "fe6f373b1ecbbdb0a5afa528f87d44ece354d02c06f9d4f54b4d5ea56a724104",
-      "output_tokens": 68,
+      "output_score": 0.5439113355780022,
+      "output_sha256": "e9e45e5c5ecd34624d88d77d4dfa7d6a841287f599fe72263a5881565744ceb2",
+      "output_tokens": 66,
       "sample_id": "cycle8-1200000-53-technical_explanation-watermarked",
       "source_score": 0.6191414141414141,
       "source_tokens": 63,
@@ -3907,7 +4401,7 @@
     {
       "bitmap_equal": true,
       "changed_characters": 6,
-      "changed_words": 3,
+      "changed_words": 6,
       "changes": [
         {
           "end": 17,
@@ -3916,16 +4410,34 @@
           "start": 14
         },
         {
-          "end": 26,
-          "output": "l\u0430ngu\u0430g\u0435",
-          "source": "language",
-          "start": 18
+          "end": 99,
+          "output": "b\u0435",
+          "source": "be",
+          "start": 97
         },
         {
-          "end": 96,
-          "output": "\u0441\u0430n",
-          "source": "can",
-          "start": 93
+          "end": 118,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 116
+        },
+        {
+          "end": 134,
+          "output": "us\u0435",
+          "source": "use",
+          "start": 131
+        },
+        {
+          "end": 207,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 204
+        },
+        {
+          "end": 256,
+          "output": "\u0430",
+          "source": "a",
+          "start": 255
         }
       ],
       "dense_bitmap_equal": true,
@@ -3941,9 +4453,9 @@
       "folded_score": 0.639520202020202,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5546176046176047,
-      "output_sha256": "9c6815d47b9c9fe2e852f7c0bf017e1dcda71e2301c8b824785a343bfb273e62",
-      "output_tokens": 74,
+      "output_score": 0.5487450260177533,
+      "output_sha256": "05e319119aa8c391ae96e39f845d40c3e4144c6473838079006d5d5614fa4cf8",
+      "output_tokens": 70,
       "sample_id": "cycle8-1200000-54-conversational_prose-watermarked",
       "source_score": 0.639520202020202,
       "source_tokens": 64,
@@ -3978,13 +4490,19 @@
     {
       "bitmap_equal": true,
       "changed_characters": 5,
-      "changed_words": 4,
+      "changed_words": 5,
       "changes": [
         {
-          "end": 62,
-          "output": "\u0430s",
-          "source": "as",
-          "start": 60
+          "end": 21,
+          "output": "\u0430",
+          "source": "a",
+          "start": 20
+        },
+        {
+          "end": 78,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 75
         },
         {
           "end": 124,
@@ -3993,16 +4511,16 @@
           "start": 121
         },
         {
-          "end": 177,
-          "output": "\u0430r\u0435",
-          "source": "are",
-          "start": 174
-        },
-        {
           "end": 205,
           "output": "\u0430",
           "source": "a",
           "start": 204
+        },
+        {
+          "end": 228,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 225
         }
       ],
       "dense_bitmap_equal": true,
@@ -4018,9 +4536,9 @@
       "folded_score": 0.6623737373737374,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5508065731946329,
-      "output_sha256": "bbab6a6f33a467474cc388001cd7ac441981ddd7154dbb3974672069496991e5",
-      "output_tokens": 71,
+      "output_score": 0.5504273504273505,
+      "output_sha256": "e92d0e608f3fa7710a16107eca0a2eb97063b003602d46419c9ea518b402ff63",
+      "output_tokens": 69,
       "sample_id": "cycle8-1200000-55-structured_instructional-watermarked",
       "source_score": 0.6623737373737374,
       "source_tokens": 64,
@@ -4054,8 +4572,8 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 2,
-      "changed_words": 2,
+      "changed_characters": 4,
+      "changed_words": 4,
       "changes": [
         {
           "end": 23,
@@ -4064,10 +4582,22 @@
           "start": 22
         },
         {
-          "end": 68,
-          "output": "\u043ef",
-          "source": "of",
-          "start": 66
+          "end": 124,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 122
+        },
+        {
+          "end": 139,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 136
+        },
+        {
+          "end": 188,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 186
         }
       ],
       "dense_bitmap_equal": true,
@@ -4083,9 +4613,9 @@
       "folded_score": 0.6215151515151515,
       "folded_tokens": 63,
       "label": "watermarked",
-      "output_score": 0.5552696779111873,
-      "output_sha256": "7ed3c1ed7c7ef27a7f93552be759e8441070275e78151d27111c4eea45fd3f07",
-      "output_tokens": 66,
+      "output_score": 0.5494568324757004,
+      "output_sha256": "be7f2210b015c2420c6ef26b3ff12801bcc8200a60be6b3c426c1cdd288c1de5",
+      "output_tokens": 67,
       "sample_id": "cycle8-1200000-56-general_explanatory-watermarked",
       "source_score": 0.6215151515151515,
       "source_tokens": 63,
@@ -4123,16 +4653,16 @@
       "changed_words": 3,
       "changes": [
         {
-          "end": 24,
-          "output": "\u043ef",
-          "source": "of",
-          "start": 22
+          "end": 17,
+          "output": "us\u0435",
+          "source": "use",
+          "start": 14
         },
         {
-          "end": 28,
-          "output": "th\u0435",
-          "source": "the",
-          "start": 25
+          "end": 144,
+          "output": "\u0430",
+          "source": "a",
+          "start": 143
         },
         {
           "end": 227,
@@ -4154,9 +4684,9 @@
       "folded_score": 0.5894966615305598,
       "folded_tokens": 63,
       "label": "watermarked",
-      "output_score": 0.5447731281064615,
-      "output_sha256": "481f1ac26b0f8d63b2d5658c7a391fe2fa61f3d43d5953b627bad4394ee6922b",
-      "output_tokens": 67,
+      "output_score": 0.5397523623330075,
+      "output_sha256": "b3839f70d21eb08221b396bb3d42a6967d14b8b8f827d04332838ca421541683",
+      "output_tokens": 66,
       "sample_id": "cycle8-1200000-57-technical_explanation-watermarked",
       "source_score": 0.5894966615305598,
       "source_tokens": 63,
@@ -4190,26 +4720,44 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 4,
-      "changed_words": 3,
+      "changed_characters": 6,
+      "changed_words": 6,
       "changes": [
         {
-          "end": 55,
-          "output": "h\u0435l\u0440",
-          "source": "help",
-          "start": 51
+          "end": 50,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 48
         },
         {
-          "end": 176,
-          "output": "\u043ef",
-          "source": "of",
-          "start": 174
+          "end": 180,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 177
         },
         {
-          "end": 251,
-          "output": "\u043eur",
-          "source": "our",
-          "start": 248
+          "end": 199,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 196
+        },
+        {
+          "end": 235,
+          "output": "W\u0435",
+          "source": "We",
+          "start": 233
+        },
+        {
+          "end": 243,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 241
+        },
+        {
+          "end": 295,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 293
         }
       ],
       "dense_bitmap_equal": true,
@@ -4225,9 +4773,9 @@
       "folded_score": 0.6403198653198653,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.546660636212875,
-      "output_sha256": "6469d9d4c599a90196a8ebb8ddb0230bf7c7ec47ce08d86a0384527dd3a00ccb",
-      "output_tokens": 71,
+      "output_score": 0.5427379859198042,
+      "output_sha256": "0a4ab76f557d698d3b6e3054c7226c22b15688743c8ba87fe4bad1d0a733b309",
+      "output_tokens": 70,
       "sample_id": "cycle8-1200000-58-conversational_prose-watermarked",
       "source_score": 0.6403198653198653,
       "source_tokens": 64,
@@ -4262,19 +4810,25 @@
     {
       "bitmap_equal": true,
       "changed_characters": 4,
-      "changed_words": 3,
+      "changed_words": 4,
       "changes": [
         {
-          "end": 68,
-          "output": "s\u0430m\u0435",
-          "source": "same",
-          "start": 64
+          "end": 63,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 60
         },
         {
-          "end": 198,
-          "output": "h\u043ew",
-          "source": "how",
-          "start": 195
+          "end": 140,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 137
+        },
+        {
+          "end": 205,
+          "output": "us\u0435",
+          "source": "use",
+          "start": 202
         },
         {
           "end": 220,
@@ -4296,9 +4850,9 @@
       "folded_score": 0.6198484848484849,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5366375620612909,
-      "output_sha256": "b0d3102d8eaa4b89493c847637dfd46231e5595e1ac50afd20da11f298dabed8",
-      "output_tokens": 70,
+      "output_score": 0.5475986277873071,
+      "output_sha256": "d41faa23196ec18a33ba6b9d97f3abc78ed95bd6a96ab365de6263fe19775523",
+      "output_tokens": 68,
       "sample_id": "cycle8-1200000-59-structured_instructional-watermarked",
       "source_score": 0.6198484848484849,
       "source_tokens": 64,
@@ -4332,15 +4886,9 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 4,
-      "changed_words": 4,
+      "changed_characters": 6,
+      "changed_words": 6,
       "changes": [
-        {
-          "end": 14,
-          "output": "\u043ef",
-          "source": "of",
-          "start": 12
-        },
         {
           "end": 52,
           "output": "\u0430",
@@ -4348,16 +4896,34 @@
           "start": 51
         },
         {
-          "end": 149,
-          "output": "l\u0430b",
-          "source": "lab",
-          "start": 146
+          "end": 112,
+          "output": "\u0430",
+          "source": "a",
+          "start": 111
         },
         {
-          "end": 183,
-          "output": "th\u0430t",
-          "source": "that",
-          "start": 179
+          "end": 136,
+          "output": "\u0430",
+          "source": "a",
+          "start": 135
+        },
+        {
+          "end": 164,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 161
+        },
+        {
+          "end": 205,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 203
+        },
+        {
+          "end": 217,
+          "output": "b\u0435",
+          "source": "be",
+          "start": 215
         }
       ],
       "dense_bitmap_equal": true,
@@ -4373,9 +4939,9 @@
       "folded_score": 0.6694444444444444,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5436454093170511,
-      "output_sha256": "cded2206a8345e5c894461d322e8016109a13da827fdd6617acc14929b50f198",
-      "output_tokens": 71,
+      "output_score": 0.5408631772268135,
+      "output_sha256": "78c4b98d341d77d1c6fcb669c9f7c34ea5aa12bcb54fc1e253b320a98df03bc5",
+      "output_tokens": 70,
       "sample_id": "cycle8-1200000-60-general_explanatory-watermarked",
       "source_score": 0.6694444444444444,
       "source_tokens": 64,
@@ -4409,14 +4975,26 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 6,
-      "changed_words": 4,
+      "changed_characters": 7,
+      "changed_words": 7,
       "changes": [
         {
-          "end": 37,
-          "output": "\u043ef",
-          "source": "of",
-          "start": 35
+          "end": 20,
+          "output": "\u0430",
+          "source": "a",
+          "start": 19
+        },
+        {
+          "end": 72,
+          "output": "us\u0435",
+          "source": "use",
+          "start": 69
+        },
+        {
+          "end": 103,
+          "output": "W\u0435",
+          "source": "We",
+          "start": 101
         },
         {
           "end": 122,
@@ -4425,16 +5003,22 @@
           "start": 119
         },
         {
-          "end": 225,
-          "output": "\u0441\u043emm\u0430nd",
-          "source": "command",
-          "start": 218
+          "end": 170,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 167
         },
         {
-          "end": 259,
-          "output": "fr\u043em",
-          "source": "from",
-          "start": 255
+          "end": 244,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 241
+        },
+        {
+          "end": 263,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 260
         }
       ],
       "dense_bitmap_equal": true,
@@ -4450,9 +5034,9 @@
       "folded_score": 0.6546934865900383,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5401875901875902,
-      "output_sha256": "6f25109af60432ce2741c85ab90453713d058958fd079b90d56ee8f79c88402f",
-      "output_tokens": 74,
+      "output_score": 0.5517488315995779,
+      "output_sha256": "c701cf9dab4cb02f7f103b1599508d764486b821e287023b416f194ecac82735",
+      "output_tokens": 71,
       "sample_id": "cycle8-1200000-61-technical_explanation-watermarked",
       "source_score": 0.6546934865900383,
       "source_tokens": 64,
@@ -4486,26 +5070,62 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 8,
-      "changed_words": 3,
+      "changed_characters": 9,
+      "changed_words": 9,
       "changes": [
         {
-          "end": 84,
-          "output": "\u0440r\u043e\u0441\u0435\u0435d",
-          "source": "proceed",
-          "start": 77
+          "end": 4,
+          "output": "Us\u0435",
+          "source": "Use",
+          "start": 1
         },
         {
-          "end": 116,
-          "output": "th\u0430t",
-          "source": "that",
-          "start": 112
+          "end": 6,
+          "output": "\u0430",
+          "source": "a",
+          "start": 5
         },
         {
-          "end": 278,
-          "output": "t\u0430k\u0435",
-          "source": "take",
-          "start": 274
+          "end": 62,
+          "output": "h\u043ew",
+          "source": "how",
+          "start": 59
+        },
+        {
+          "end": 92,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 89
+        },
+        {
+          "end": 100,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 98
+        },
+        {
+          "end": 104,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 101
+        },
+        {
+          "end": 231,
+          "output": "us\u0435",
+          "source": "use",
+          "start": 228
+        },
+        {
+          "end": 247,
+          "output": "th\u0435",
+          "source": "the",
+          "start": 244
+        },
+        {
+          "end": 273,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 271
         }
       ],
       "dense_bitmap_equal": true,
@@ -4521,9 +5141,9 @@
       "folded_score": 0.6591810966810966,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5363997113997114,
-      "output_sha256": "cd17c2a192c04078f7ae9d877e306dd327ffe150ac1fef0082e01f4b54efe67e",
-      "output_tokens": 76,
+      "output_score": 0.549948009506833,
+      "output_sha256": "e0aaff2eaf8a85a7c5d9f2cfaa2059bd37ed135f5b3b040ab144cfa39964703d",
+      "output_tokens": 74,
       "sample_id": "cycle8-1200000-62-conversational_prose-watermarked",
       "source_score": 0.6591810966810966,
       "source_tokens": 64,
@@ -4557,20 +5177,26 @@
     },
     {
       "bitmap_equal": true,
-      "changed_characters": 6,
-      "changed_words": 4,
+      "changed_characters": 5,
+      "changed_words": 5,
       "changes": [
         {
-          "end": 13,
-          "output": "s\u0435\u0441\u043end",
-          "source": "second",
-          "start": 7
+          "end": 21,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 19
         },
         {
           "end": 68,
           "output": "f\u0435w",
           "source": "few",
           "start": 65
+        },
+        {
+          "end": 78,
+          "output": "t\u043e",
+          "source": "to",
+          "start": 76
         },
         {
           "end": 163,
@@ -4598,16 +5224,18 @@
       "folded_score": 0.6336868686868686,
       "folded_tokens": 64,
       "label": "watermarked",
-      "output_score": 0.5487930148947098,
-      "output_sha256": "f906fbf117f7886c48d8e013c611ddd45a4527c0d3f30e4cd442d983f110c89f",
-      "output_tokens": 73,
+      "output_score": 0.5498084291187739,
+      "output_sha256": "38546949cc74e60220a0b33c94b2cae6fb7ff8292276e52f1b8c1d592c861565",
+      "output_tokens": 71,
       "sample_id": "cycle8-1200000-63-structured_instructional-watermarked",
       "source_score": 0.6336868686868686,
       "source_tokens": 64,
       "stored_identity_score": 0.6336868686868686
     }
   ],
-  "rows_sha256": "adf11404f30c6b255b21c196c1e832a39aad1dc942ec10e17fb9c6251c50cd05",
+  "rows_sha256": "d90da4774c16a44e02fa63403ecf58f126d129bb50f36730e415c5cef755f89c",
+  "safety_margin": 0.005,
+  "selection_threshold": 0.5520987654320988,
   "source_artifact": "evidence/cycle8-gate-v2-confirmation-1200000-n64-2026-08-27/detector-compare.json",
   "summaries": {
     "unwatermarked": {
@@ -4615,14 +5243,14 @@
       "bitmap_equal_count": 64,
       "changed_characters": {
         "count": 64,
-        "max": 3,
+        "max": 1,
         "mean": 0.046875,
         "min": 0
       },
       "changed_words": {
         "count": 64,
         "max": 1,
-        "mean": 0.015625,
+        "mean": 0.046875,
         "min": 0
       },
       "dense_changed_characters": {
@@ -4659,15 +5287,15 @@
       },
       "output_tokens": {
         "count": 64,
-        "max": 69,
-        "mean": 64.046875,
+        "max": 65,
+        "mean": 64.015625,
         "min": 63
       },
       "sample_count": 64,
       "score": {
         "count": 64,
-        "max": 0.5552072448624172,
-        "mean": 0.5042929669808849,
+        "max": 0.5517045454545454,
+        "mean": 0.5037819718042574,
         "min": 0.42234848484848486
       },
       "source_score": {
@@ -4682,14 +5310,14 @@
       "bitmap_equal_count": 64,
       "changed_characters": {
         "count": 64,
-        "max": 14,
-        "mean": 5.921875,
+        "max": 10,
+        "mean": 4.59375,
         "min": 1
       },
       "changed_words": {
         "count": 64,
-        "max": 7,
-        "mean": 3,
+        "max": 10,
+        "mean": 4.59375,
         "min": 1
       },
       "dense_changed_characters": {
@@ -4726,16 +5354,16 @@
       },
       "output_tokens": {
         "count": 64,
-        "max": 86,
-        "mean": 73.328125,
-        "min": 66
+        "max": 74,
+        "mean": 68.90625,
+        "min": 63
       },
       "sample_count": 64,
       "score": {
         "count": 64,
-        "max": 0.5569712274257729,
-        "mean": 0.5455137454245779,
-        "min": 0.5299873737373737
+        "max": 0.5519881353214686,
+        "mean": 0.5455407883763248,
+        "min": 0.5258136924803591
       },
       "source_score": {
         "count": 64,

@@ -9,8 +9,8 @@ Unlike the historical FuckMark mechanism, this arm adds no hidden Unicode payloa
 The positive claim is deliberately narrow:
 
 - **Appearance:** source and output produce identical grayscale Pillow masks for every listed font at sizes 12, 16, and 24 under Pillow's BASIC layout engine.
-- **Detection:** the minimized output scores below the frozen Gate v2 threshold `0.5570987654320988` for every watermarked sample in `cycle8-gate-v2-confirmation-1200000-n64-2026-08-27`.
-- **Optimization:** the benchmark uses exact detector feedback to remove redundant substitutions greedily. `detector_access_used_for_selection` is therefore true.
+- **Detection:** the minimized output scores below the `0.5520987654320988` selection threshold, a `0.005` margin under the frozen Gate v2 threshold `0.5570987654320988`, for every watermarked sample in `cycle8-gate-v2-confirmation-1200000-n64-2026-08-27`.
+- **Optimization:** the benchmark uses exact detector feedback to remove redundant substitutions greedily, minimizing token inflation first and changed characters second under the safety margin. `detector_access_used_for_selection` is therefore true.
 
 This is not a universal appearance or watermark-removal proof. Different fonts, HarfBuzz/Pango/DirectWrite shaping, hinting, zoom, CSS, accessibility extraction, search, spelling, or confusable-aware canonicalization can expose the Cyrillic substitution. The benchmark also replays a targeted Cyrillic-to-ASCII fold: it restored the source for 64/64 watermarked samples and restored detection for 64/64, with mean score `0.6340649`. The claim only covers the measured raw GPT-2/SynthID detector arm.
 
@@ -28,12 +28,12 @@ The local benchmark required `torch`, `tiktoken`, and `pillow` in addition to th
 
 | Label | Samples | Bitmap equal | Below threshold | Changed words mean | Output tokens mean |
 |---|---:|---:|---:|---:|---:|
-| Watermarked | 64 | 64 | 64 | 3.0 | 73.33 |
-| Unwatermarked | 64 | 64 | 64 | 0.016 | 64.05 |
+| Watermarked | 64 | 64 | 64 | 4.59 | 68.91 |
+| Unwatermarked | 64 | 64 | 64 | 0.047 | 64.02 |
 
-For the watermarked arm, mean detector score fell from `0.6340649` to `0.5455137`, with maximum `0.5569712`, below the `0.5570988` threshold. The source-score replay matched the stored identity scores with maximum absolute error `0.0`.
+For the watermarked arm, mean detector score fell from `0.6340649` to `0.5455408`, with maximum `0.5519881`, below the `0.5520988` selection threshold and `0.0051107` below the Gate v2 threshold. The source-score replay matched the stored identity scores with maximum absolute error `0.0`.
 
-The dense pre-minimization arm changed about 32 words and raised the mean token count to 144.16. The greedy minimizer reduced that to about 3 words and 73.33 tokens while keeping all 64 watermarked outputs below threshold.
+The dense pre-minimization arm changed about 32 words and raised the mean token count to 144.16. The optimized arm uses about 4.59 one-character word substitutions and 68.91 tokens. Compared with the earlier score-only minimizer, mean token count fell from `73.33` to `68.91`, worst-case token count fell from `86` to `74`, and the worst-case score gained a guaranteed `0.005` margin under threshold.
 
 ## Files
 
